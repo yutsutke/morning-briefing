@@ -1,6 +1,6 @@
 {
-  "generated_at_jst": "2026-11-28T11:11:33+09:00",
-  "generated_at_utc": "2026-11-28T02:11:33+00:00",
+  "generated_at_jst": "2026-11-29T04:50:18+09:00",
+  "generated_at_utc": "2026-11-28T19:50:18+00:00",
   "location": {
     "name": "八王子",
     "lat": 35.66,
@@ -10,28 +10,19 @@
     "source": "open-meteo + JMA",
     "daily": [
       {
-        "date": "2026-11-28",
-        "wday": "土",
-        "tmax": 20.2,
-        "tmin": 8.5,
-        "pop": 100,
-        "code": 61,
-        "label": "弱い雨"
-      },
-      {
         "date": "2026-11-29",
         "wday": "日",
         "tmax": 13.4,
-        "tmin": 4.4,
-        "pop": 17,
-        "code": 2,
-        "label": "晴れ時々曇り"
+        "tmin": 4.3,
+        "pop": 24,
+        "code": 3,
+        "label": "曇り"
       },
       {
         "date": "2026-11-30",
         "wday": "月",
         "tmax": 14.3,
-        "tmin": 3.8,
+        "tmin": 3.4,
         "pop": 0,
         "code": 0,
         "label": "快晴"
@@ -39,8 +30,8 @@
       {
         "date": "2026-12-01",
         "wday": "火",
-        "tmax": 15.8,
-        "tmin": 2.6,
+        "tmax": 17.7,
+        "tmin": 6.4,
         "pop": 0,
         "code": 0,
         "label": "快晴"
@@ -48,39 +39,44 @@
       {
         "date": "2026-12-02",
         "wday": "水",
-        "tmax": 16.4,
-        "tmin": 5.5,
-        "pop": 10,
+        "tmax": 14.1,
+        "tmin": 4.6,
+        "pop": 16,
         "code": 51,
         "label": "弱い霧雨"
       },
       {
         "date": "2026-12-03",
         "wday": "木",
-        "tmax": 16.2,
-        "tmin": 8.3,
-        "pop": 10,
-        "code": 53,
-        "label": "霧雨"
+        "tmax": 15.7,
+        "tmin": 5.7,
+        "pop": 8,
+        "code": 45,
+        "label": "霧"
       },
       {
         "date": "2026-12-04",
         "wday": "金",
-        "tmax": 17.5,
+        "tmax": 14.9,
         "tmin": 6.8,
-        "pop": 12,
-        "code": 1,
-        "label": "晴れ"
+        "pop": 2,
+        "code": 3,
+        "label": "曇り"
+      },
+      {
+        "date": "2026-12-05",
+        "wday": "土",
+        "tmax": 15.5,
+        "tmin": 6.1,
+        "pop": 19,
+        "code": 3,
+        "label": "曇り"
       }
     ],
     "jma_text_tokyo": [
       {
-        "date": "2026-11-28",
-        "text": "くもり夕方から晴れ所により昼前雨"
-      },
-      {
         "date": "2026-11-29",
-        "text": "晴れ"
+        "text": "くもり昼前から晴れ所により昼前まで雨で雷を伴う"
       },
       {
         "date": "2026-11-30",
@@ -120,94 +116,94 @@
         {
           "ticker": "RDW",
           "name": "Redwire",
-          "price": 5.89,
-          "prev_close": 5.9,
-          "change": -0.01,
-          "pct": -0.17
+          "price": 6.43,
+          "prev_close": 5.89,
+          "change": 0.54,
+          "pct": 9.17
         },
         {
           "ticker": "LUNR",
           "name": "Intuitive Machines",
-          "price": 9.14,
-          "prev_close": 8.93,
-          "change": 0.21,
-          "pct": 2.35
+          "price": 10.0,
+          "prev_close": 9.14,
+          "change": 0.86,
+          "pct": 9.41
         },
         {
           "ticker": "SPCX",
           "name": "SpaceX",
-          "price": 127.44,
-          "prev_close": 125.81,
-          "change": 1.63,
-          "pct": 1.3
+          "price": 133.59,
+          "prev_close": 127.44,
+          "change": 6.15,
+          "pct": 4.83
         },
         {
           "ticker": "VOYG",
           "name": "Voyager Technologies",
-          "price": 18.3,
-          "prev_close": 17.88,
-          "change": 0.42,
-          "pct": 2.35
+          "price": 19.42,
+          "prev_close": 18.3,
+          "change": 1.12,
+          "pct": 6.12
         },
         {
           "ticker": "RKLB",
           "name": "Rocket Lab",
-          "price": 47.02,
-          "prev_close": 45.98,
-          "change": 1.04,
-          "pct": 2.26
+          "price": 50.88,
+          "prev_close": 47.02,
+          "change": 3.86,
+          "pct": 8.21
         },
         {
           "ticker": "ASTS",
           "name": "AST SpaceMobile",
-          "price": 26.02,
-          "prev_close": 23.6,
-          "change": 2.42,
-          "pct": 10.25
+          "price": 26.85,
+          "prev_close": 26.02,
+          "change": 0.83,
+          "pct": 3.19
         }
       ],
       "ai_semi": [
         {
           "ticker": "NVDA",
           "name": "NVIDIA",
-          "price": 149.3,
-          "prev_close": 155.38,
-          "change": -6.08,
-          "pct": -3.91
+          "price": 150.49,
+          "prev_close": 149.3,
+          "change": 1.19,
+          "pct": 0.8
         },
         {
           "ticker": "MU",
           "name": "Micron",
-          "price": 601.25,
-          "prev_close": 629.79,
-          "change": -28.54,
-          "pct": -4.53
+          "price": 646.95,
+          "prev_close": 601.25,
+          "change": 45.7,
+          "pct": 7.6
         },
         {
           "ticker": "AVGO",
           "name": "Broadcom",
-          "price": 300.86,
-          "prev_close": 301.08,
-          "change": -0.22,
-          "pct": -0.07
+          "price": 312.34,
+          "prev_close": 300.86,
+          "change": 11.48,
+          "pct": 3.82
         },
         {
           "ticker": "TSM",
           "name": "TSMC",
-          "price": 342.34,
-          "prev_close": 349.2,
-          "change": -6.86,
-          "pct": -1.96
+          "price": 353.34,
+          "prev_close": 342.34,
+          "change": 11.0,
+          "pct": 3.21
         }
       ],
       "robotics": [
         {
           "ticker": "AGLT",
           "name": "Agility Robotics",
-          "price": 6.49,
-          "prev_close": 5.39,
-          "change": 1.1,
-          "pct": 20.41
+          "price": 6.65,
+          "prev_close": 6.49,
+          "change": 0.16,
+          "pct": 2.47
         }
       ]
     },
