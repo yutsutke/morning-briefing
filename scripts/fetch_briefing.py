@@ -6,11 +6,12 @@ Runs on GitHub Actions (open network), writes data/briefing.json.
 Chat then reads it via:
   https://raw.githubusercontent.com/yutsutke/<repo>/main/data/briefing.json
 
-Data sources (weather = keyless; stocks = yfinance keyless, movers = optional FMP key):
+Data sources (all keyless except the optional FMP key):
   - Open-Meteo   : numeric daily forecast for Hachioji
   - JMA (気象庁)  : official Tokyo-area weather text
-  - yfinance     : index levels + watchlist quotes
-  - FMP (optional): market gainers/losers, only if FMP_API_KEY secret is set
+  - yfinance     : index levels + watchlist quotes + crude oil futures (Brent / WTI)
+  - yfinance screener : US day gainers/losers (Yahoo predefined "day_gainers"/"day_losers")
+  - FMP (optional): market gainers/losers, used instead of the screener if FMP_API_KEY is set
 
 Design notes:
   - Fetch EVERYTHING every day. Day-of-week rules (skip Mon stock ranking,
@@ -39,6 +40,8 @@ SPACE = ["RDW", "LUNR", "SPCX", "VOYG", "RKLB", "ASTS"]
 AI_SEMI = ["NVDA", "MU", "AVGO", "TSM"]
 # Robotics: Agility Robotics (AGLT). Former SPAC CCXI; merger closed 2026-11-04, AGLT trading from 2026-11-05
 ROBOTICS = ["AGLT"]
+# Crude oil front-month futures (continuous contracts on Yahoo)
+COMMODITIES = ["BZ=F", "CL=F"]
 
 NAMES = {
     "^GSPC": "S&P 500", "^IXIC": "NASDAQ総合", "^DJI": "ダウ工業株30種",
@@ -47,7 +50,12 @@ NAMES = {
     "NVDA": "NVIDIA", "MU": "Micron",
     "AVGO": "Broadcom", "TSM": "TSMC",
     "AGLT": "Agility Robotics",
+    "BZ=F": "ブレント原油（先物）", "CL=F": "WTI原油（先物）",
 }
+
+# Universe of the Yahoo predefined screeners, written into the JSON so the
+# reader knows what the ranking covers (small caps are excluded).
+SCREENER_UNIVERSE = "米国株・時価総額20億ドル以上・株価5ドル以上（Yahoo 定義済みスクリーナー）"
 
 # ---- Weather code map (WMO -> Japanese) ---------------------------------
 WMO = {
@@ -159,6 +167,39 @@ def fetch_quotes(tickers):
     return out
 
 
+def parse_screen_quotes(quotes, n=3):
+    """Turn Yahoo screener quote dicts into the movers row format."""
+    out = []
+    for q in quotes[:n]:
+        pct = q.get("regularMarketChangePercent")
+        price = q.get("regularMarketPrice")
+        cap = q.get("marketCap")
+        out.append({
+            "ticker": q.get("symbol"),
+            "name": q.get("longName") or q.get("shortName") or q.get("symbol"),
+            "price": round(float(price), 2) if price is not None else None,
+            "pct": round(float(pct), 2) if pct is not None else None,
+            "market_cap_busd": round(cap / 1e9, 1) if cap else None,
+            "exchange": q.get("fullExchangeName"),
+        })
+    return out
+
+
+def fetch_movers_yahoo(n=3):
+    import yfinance as yf
+
+    def top(name):
+        res = yf.screen(name, count=max(n, 10))
+        return parse_screen_quotes(res.get("quotes", []), n)
+
+    return {
+        "source": "yahoo-screener",
+        "universe": SCREENER_UNIVERSE,
+        "gainers": top("day_gainers"),
+        "losers": top("day_losers"),
+    }
+
+
 def fetch_movers_fmp(key, n=3):
     base = "https://financialmodelingprep.com/api/v3/stock_market"
 
@@ -171,7 +212,8 @@ def fetch_movers_fmp(key, n=3):
             "price": i.get("price"), "pct": i.get("changesPercentage"),
         } for i in rows[:n]]
 
-    return {"gainers": top(f"{base}/gainers"), "losers": top(f"{base}/losers")}
+    return {"source": "fmp", "universe": "米国株（FMP）",
+            "gainers": top(f"{base}/gainers"), "losers": top(f"{base}/losers")}
 
 
 # ---- Main ----------------------------------------------------------------
@@ -193,20 +235,33 @@ def main():
     except Exception as e:
         errors.append(f"quotes: {e}")
 
+    commodities = None
+    try:
+        commodities = fetch_quotes(COMMODITIES)
+    except Exception as e:
+        errors.append(f"commodities: {e}")
+
+    # Movers: FMP if a key is set, otherwise (or if FMP fails) the Yahoo screener.
     movers = None
     fmp_key = os.environ.get("FMP_API_KEY")
     if fmp_key:
         try:
             movers = fetch_movers_fmp(fmp_key)
         except Exception as e:
-            errors.append(f"movers: {e}")
+            errors.append(f"movers(fmp): {e}")
+    if movers is None:
+        try:
+            movers = fetch_movers_yahoo()
+        except Exception as e:
+            errors.append(f"movers(yahoo): {e}")
 
     payload = {
         "generated_at_jst": now.isoformat(timespec="seconds"),
         "generated_at_utc": now.astimezone(timezone.utc).isoformat(timespec="seconds"),
         "location": {"name": LOCATION_NAME, "lat": LAT, "lon": LON},
         "weather": weather,
-        "markets": {"indices": indices, "watchlist": watchlist, "movers": movers},
+        "markets": {"indices": indices, "watchlist": watchlist,
+                    "commodities": commodities, "movers": movers},
         "errors": errors,
     }
 
