@@ -1,6 +1,6 @@
 {
-  "generated_at_jst": "2026-12-01T06:10:20+09:00",
-  "generated_at_utc": "2026-11-30T21:10:20+00:00",
+  "generated_at_jst": "2026-12-01T18:05:14+09:00",
+  "generated_at_utc": "2026-12-01T09:05:14+00:00",
   "location": {
     "name": "八王子",
     "lat": 35.66,
@@ -12,8 +12,8 @@
       {
         "date": "2026-12-01",
         "wday": "火",
-        "tmax": 19.0,
-        "tmin": 6.0,
+        "tmax": 18.0,
+        "tmin": 4.7,
         "pop": 0,
         "code": 0,
         "label": "快晴"
@@ -21,56 +21,56 @@
       {
         "date": "2026-12-02",
         "wday": "水",
-        "tmax": 16.6,
-        "tmin": 8.0,
-        "pop": 10,
+        "tmax": 16.3,
+        "tmin": 7.3,
+        "pop": 14,
         "code": 2,
         "label": "晴れ時々曇り"
       },
       {
         "date": "2026-12-03",
         "wday": "木",
-        "tmax": 17.4,
-        "tmin": 9.1,
+        "tmax": 19.9,
+        "tmin": 8.9,
         "pop": 10,
-        "code": 3,
-        "label": "曇り"
-      },
-      {
-        "date": "2026-12-04",
-        "wday": "金",
-        "tmax": 14.2,
-        "tmin": 8.0,
-        "pop": 2,
         "code": 2,
         "label": "晴れ時々曇り"
       },
       {
+        "date": "2026-12-04",
+        "wday": "金",
+        "tmax": 14.5,
+        "tmin": 8.4,
+        "pop": 0,
+        "code": 3,
+        "label": "曇り"
+      },
+      {
         "date": "2026-12-05",
         "wday": "土",
-        "tmax": 14.3,
-        "tmin": 4.3,
-        "pop": 1,
+        "tmax": 14.4,
+        "tmin": 4.5,
+        "pop": 3,
         "code": 2,
         "label": "晴れ時々曇り"
       },
       {
         "date": "2026-12-06",
         "wday": "日",
-        "tmax": 18.2,
-        "tmin": 6.2,
-        "pop": 64,
-        "code": 53,
-        "label": "霧雨"
+        "tmax": 11.6,
+        "tmin": 6.4,
+        "pop": 52,
+        "code": 81,
+        "label": "やや強いにわか雨"
       },
       {
         "date": "2026-12-07",
         "wday": "月",
         "tmax": 14.1,
-        "tmin": 11.1,
-        "pop": 64,
-        "code": 80,
-        "label": "にわか雨"
+        "tmin": 10.2,
+        "pop": 92,
+        "code": 81,
+        "label": "やや強いにわか雨"
       }
     ],
     "jma_text_tokyo": [
@@ -80,7 +80,11 @@
       },
       {
         "date": "2026-12-02",
-        "text": "晴れ昼過ぎからくもり"
+        "text": "晴れ昼前からくもり"
+      },
+      {
+        "date": "2026-12-03",
+        "text": "くもり時々晴れ"
       }
     ]
   },
@@ -140,10 +144,10 @@
         {
           "ticker": "VOYG",
           "name": "Voyager Technologies",
-          "price": 19.41,
+          "price": 19.42,
           "prev_close": 19.42,
-          "change": -0.01,
-          "pct": -0.05
+          "change": 0.0,
+          "pct": 0.0
         },
         {
           "ticker": "RKLB",
@@ -190,10 +194,10 @@
         {
           "ticker": "TSM",
           "name": "TSMC",
-          "price": 365.01,
+          "price": 365.37,
           "prev_close": 353.34,
-          "change": 11.67,
-          "pct": 3.3
+          "change": 12.03,
+          "pct": 3.4
         }
       ],
       "robotics": [
