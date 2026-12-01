@@ -40,8 +40,19 @@ SPACE = ["RDW", "LUNR", "SPCX", "VOYG", "RKLB", "ASTS"]
 AI_SEMI = ["NVDA", "MU", "AVGO", "TSM"]
 # Robotics: Agility Robotics (AGLT). Former SPAC CCXI; merger closed 2026-11-04, AGLT trading from 2026-11-05
 ROBOTICS = ["AGLT"]
-# Crude oil front-month futures (continuous contracts on Yahoo)
-COMMODITIES = ["BZ=F", "CL=F"]
+# Crude oil futures. WTI uses Yahoo's continuous CL=F. Brent's continuous BZ=F
+# splices the expired and new contracts on the roll (seen 2026-12-01: -3.8% shown
+# vs +4.8% actual), so Brent uses the explicit front-month contract instead.
+MONTH_CODES = "FGHJKMNQUVXZ"
+
+
+def brent_front_ticker(today):
+    """Brent contract for month M+2 expires on the last business day of month M,
+    so during month M the front contract is M+2. e.g. 2026-12 -> BZG27.NYM."""
+    m = today.month + 2
+    y = today.year + (m - 1) // 12
+    m = (m - 1) % 12 + 1
+    return f"BZ{MONTH_CODES[m - 1]}{y % 100:02d}.NYM", f"{y}-{m:02d}"
 
 NAMES = {
     "^GSPC": "S&P 500", "^IXIC": "NASDAQ総合", "^DJI": "ダウ工業株30種",
@@ -50,7 +61,7 @@ NAMES = {
     "NVDA": "NVIDIA", "MU": "Micron",
     "AVGO": "Broadcom", "TSM": "TSMC",
     "AGLT": "Agility Robotics",
-    "BZ=F": "ブレント原油（先物）", "CL=F": "WTI原油（先物）",
+    "BZ=F": "ブレント原油（先物・連続限月）", "CL=F": "WTI原油（先物・期近）",
 }
 
 # Universe of the Yahoo predefined screeners, written into the JSON so the
@@ -258,7 +269,13 @@ def main():
 
     commodities = None
     try:
-        commodities = fetch_quotes(COMMODITIES, recent=5)
+        bz, bz_month = brent_front_ticker(now)
+        NAMES[bz] = f"ブレント原油（先物・{bz_month}限）"
+        brent = fetch_quotes([bz], recent=5)
+        if "error" in brent[0] or brent[0].get("pct") is None:
+            errors.append(f"commodities: {bz} unavailable, fell back to BZ=F")
+            brent = fetch_quotes(["BZ=F"], recent=5)
+        commodities = brent + fetch_quotes(["CL=F"], recent=5)
     except Exception as e:
         errors.append(f"commodities: {e}")
 
