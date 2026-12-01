@@ -1,6 +1,6 @@
 {
-  "generated_at_jst": "2026-12-02T06:10:23+09:00",
-  "generated_at_utc": "2026-12-01T21:10:23+00:00",
+  "generated_at_jst": "2026-12-02T08:14:47+09:00",
+  "generated_at_utc": "2026-12-01T23:14:47+00:00",
   "location": {
     "name": "八王子",
     "lat": 35.66,
@@ -92,7 +92,8 @@
         "price": 7404.2,
         "prev_close": 7344.73,
         "change": 59.47,
-        "pct": 0.81
+        "pct": 0.81,
+        "as_of": "2026-12-01"
       },
       {
         "ticker": "^IXIC",
@@ -100,7 +101,8 @@
         "price": 24800.05,
         "prev_close": 24479.21,
         "change": 320.84,
-        "pct": 1.31
+        "pct": 1.31,
+        "as_of": "2026-12-01"
       },
       {
         "ticker": "^DJI",
@@ -108,7 +110,8 @@
         "price": 50935.33,
         "prev_close": 50823.73,
         "change": 111.6,
-        "pct": 0.22
+        "pct": 0.22,
+        "as_of": "2026-12-01"
       }
     ],
     "watchlist": {
@@ -119,7 +122,8 @@
           "price": 7.06,
           "prev_close": 6.73,
           "change": 0.33,
-          "pct": 4.9
+          "pct": 4.9,
+          "as_of": "2026-12-01"
         },
         {
           "ticker": "LUNR",
@@ -127,7 +131,8 @@
           "price": 11.42,
           "prev_close": 10.96,
           "change": 0.46,
-          "pct": 4.2
+          "pct": 4.2,
+          "as_of": "2026-12-01"
         },
         {
           "ticker": "SPCX",
@@ -135,7 +140,8 @@
           "price": 137.5,
           "prev_close": 137.92,
           "change": -0.42,
-          "pct": -0.3
+          "pct": -0.3,
+          "as_of": "2026-12-01"
         },
         {
           "ticker": "VOYG",
@@ -143,7 +149,8 @@
           "price": 20.24,
           "prev_close": 19.42,
           "change": 0.82,
-          "pct": 4.22
+          "pct": 4.22,
+          "as_of": "2026-12-01"
         },
         {
           "ticker": "RKLB",
@@ -151,7 +158,8 @@
           "price": 58.19,
           "prev_close": 54.27,
           "change": 3.92,
-          "pct": 7.22
+          "pct": 7.22,
+          "as_of": "2026-12-01"
         },
         {
           "ticker": "ASTS",
@@ -159,7 +167,8 @@
           "price": 29.55,
           "prev_close": 28.59,
           "change": 0.96,
-          "pct": 3.36
+          "pct": 3.36,
+          "as_of": "2026-12-01"
         }
       ],
       "ai_semi": [
@@ -169,7 +178,8 @@
           "price": 156.67,
           "prev_close": 152.55,
           "change": 4.12,
-          "pct": 2.7
+          "pct": 2.7,
+          "as_of": "2026-12-01"
         },
         {
           "ticker": "MU",
@@ -177,7 +187,8 @@
           "price": 731.58,
           "prev_close": 690.46,
           "change": 41.12,
-          "pct": 5.96
+          "pct": 5.96,
+          "as_of": "2026-12-01"
         },
         {
           "ticker": "AVGO",
@@ -185,15 +196,17 @@
           "price": 341.86,
           "prev_close": 324.3,
           "change": 17.56,
-          "pct": 5.41
+          "pct": 5.41,
+          "as_of": "2026-12-01"
         },
         {
           "ticker": "TSM",
           "name": "TSMC",
-          "price": 378.04,
+          "price": 378.32,
           "prev_close": 365.37,
-          "change": 12.67,
-          "pct": 3.47
+          "change": 12.95,
+          "pct": 3.54,
+          "as_of": "2026-12-01"
         }
       ],
       "robotics": [
@@ -203,11 +216,131 @@
           "price": 8.77,
           "prev_close": 8.12,
           "change": 0.65,
-          "pct": 8.0
+          "pct": 8.0,
+          "as_of": "2026-12-01"
         }
       ]
     },
-    "movers": null
+    "commodities": [
+      {
+        "ticker": "BZG27.NYM",
+        "name": "ブレント原油（先物・2027-02限）",
+        "price": 94.65,
+        "prev_close": 90.44,
+        "change": 4.21,
+        "pct": 4.66,
+        "as_of": "2026-12-01",
+        "recent": [
+          {
+            "date": "2026-11-24",
+            "close": 88.78
+          },
+          {
+            "date": "2026-11-25",
+            "close": 90.64
+          },
+          {
+            "date": "2026-11-27",
+            "close": 90.84
+          },
+          {
+            "date": "2026-11-30",
+            "close": 90.44
+          },
+          {
+            "date": "2026-12-01",
+            "close": 94.65
+          }
+        ]
+      },
+      {
+        "ticker": "CL=F",
+        "name": "WTI原油（先物・期近）",
+        "price": 86.24,
+        "prev_close": 82.4,
+        "change": 3.84,
+        "pct": 4.66,
+        "as_of": "2026-12-01",
+        "recent": [
+          {
+            "date": "2026-11-24",
+            "close": 82.05
+          },
+          {
+            "date": "2026-11-25",
+            "close": 83.68
+          },
+          {
+            "date": "2026-11-27",
+            "close": 83.08
+          },
+          {
+            "date": "2026-11-30",
+            "close": 82.4
+          },
+          {
+            "date": "2026-12-01",
+            "close": 86.24
+          }
+        ]
+      }
+    ],
+    "movers": {
+      "source": "yahoo-screener",
+      "universe": "米国株・時価総額20億ドル以上・株価5ドル以上（Yahoo 定義済みスクリーナー）",
+      "gainers": [
+        {
+          "ticker": "BE",
+          "name": "Bloom Energy Corporation",
+          "price": 227.22,
+          "pct": 18.09,
+          "market_cap_busd": 67.2,
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "FRVO",
+          "name": "Fervo Energy Company",
+          "price": 11.97,
+          "pct": 17.7,
+          "market_cap_busd": 3.5,
+          "exchange": "NasdaqGS"
+        },
+        {
+          "ticker": "CBRS",
+          "name": "Cerebras Systems Inc.",
+          "price": 116.77,
+          "pct": 17.29,
+          "market_cap_busd": 28.4,
+          "exchange": "NasdaqGS"
+        }
+      ],
+      "losers": [
+        {
+          "ticker": "PCVX",
+          "name": "Vaxcyte, Inc.",
+          "price": 50.0,
+          "pct": -23.12,
+          "market_cap_busd": 7.9,
+          "exchange": "NasdaqGS"
+        },
+        {
+          "ticker": "RBRK",
+          "name": "Rubrik, Inc.",
+          "price": 100.85,
+          "pct": -13.6,
+          "market_cap_busd": 20.8,
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "CNR",
+          "name": "Core Natural Resources, Inc.",
+          "price": 74.55,
+          "pct": -11.05,
+          "market_cap_busd": 3.6,
+          "exchange": "NYSE"
+        }
+      ]
+    }
   },
   "errors": []
 }

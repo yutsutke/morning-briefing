@@ -6,11 +6,12 @@ Runs on GitHub Actions (open network), writes data/briefing.json.
 Chat then reads it via:
   https://raw.githubusercontent.com/yutsutke/<repo>/main/data/briefing.json
 
-Data sources (weather = keyless; stocks = yfinance keyless, movers = optional FMP key):
+Data sources (all keyless except the optional FMP key):
   - Open-Meteo   : numeric daily forecast for Hachioji
   - JMA (気象庁)  : official Tokyo-area weather text
-  - yfinance     : index levels + watchlist quotes
-  - FMP (optional): market gainers/losers, only if FMP_API_KEY secret is set
+  - yfinance     : index levels + watchlist quotes + crude oil futures (Brent / WTI)
+  - yfinance screener : US day gainers/losers (Yahoo predefined "day_gainers"/"day_losers")
+  - FMP (optional): market gainers/losers, used instead of the screener if FMP_API_KEY is set
 
 Design notes:
   - Fetch EVERYTHING every day. Day-of-week rules (skip Mon stock ranking,
@@ -39,6 +40,19 @@ SPACE = ["RDW", "LUNR", "SPCX", "VOYG", "RKLB", "ASTS"]
 AI_SEMI = ["NVDA", "MU", "AVGO", "TSM"]
 # Robotics: Agility Robotics (AGLT). Former SPAC CCXI; merger closed 2026-11-04, AGLT trading from 2026-11-05
 ROBOTICS = ["AGLT"]
+# Crude oil futures. WTI uses Yahoo's continuous CL=F. Brent's continuous BZ=F
+# splices the expired and new contracts on the roll (seen 2026-12-01: -3.8% shown
+# vs +4.8% actual), so Brent uses the explicit front-month contract instead.
+MONTH_CODES = "FGHJKMNQUVXZ"
+
+
+def brent_front_ticker(today):
+    """Brent contract for month M+2 expires on the last business day of month M,
+    so during month M the front contract is M+2. e.g. 2026-12 -> BZG27.NYM."""
+    m = today.month + 2
+    y = today.year + (m - 1) // 12
+    m = (m - 1) % 12 + 1
+    return f"BZ{MONTH_CODES[m - 1]}{y % 100:02d}.NYM", f"{y}-{m:02d}"
 
 NAMES = {
     "^GSPC": "S&P 500", "^IXIC": "NASDAQ総合", "^DJI": "ダウ工業株30種",
@@ -47,7 +61,12 @@ NAMES = {
     "NVDA": "NVIDIA", "MU": "Micron",
     "AVGO": "Broadcom", "TSM": "TSMC",
     "AGLT": "Agility Robotics",
+    "BZ=F": "ブレント原油（先物・連続限月）", "CL=F": "WTI原油（先物・期近）",
 }
+
+# Universe of the Yahoo predefined screeners, written into the JSON so the
+# reader knows what the ranking covers (small caps are excluded).
+SCREENER_UNIVERSE = "米国株・時価総額20億ドル以上・株価5ドル以上（Yahoo 定義済みスクリーナー）"
 
 # ---- Weather code map (WMO -> Japanese) ---------------------------------
 WMO = {
@@ -101,8 +120,24 @@ def parse_jma_tokyo_text(data, area_name="東京地方"):
 
 
 # ---- Network fetchers ----------------------------------------------------
+def get_with_retry(url, tries=3, timeout=30, **kw):
+    """GET with a few retries; Open-Meteo occasionally times out on the runner."""
+    last = None
+    for i in range(tries):
+        try:
+            r = requests.get(url, timeout=timeout, **kw)
+            r.raise_for_status()
+            return r
+        except Exception as e:
+            last = e
+            if i < tries - 1:
+                import time
+                time.sleep(5 * (i + 1))
+    raise last
+
+
 def fetch_weather():
-    om = requests.get(
+    om = get_with_retry(
         "https://api.open-meteo.com/v1/forecast",
         params={
             "latitude": LAT, "longitude": LON,
@@ -111,9 +146,7 @@ def fetch_weather():
             "timezone": "Asia/Tokyo",
             "forecast_days": 7,
         },
-        timeout=20,
     )
-    om.raise_for_status()
     daily = parse_open_meteo(om.json())
 
     jma_text = []
@@ -130,7 +163,9 @@ def fetch_weather():
     return {"source": "open-meteo + JMA", "daily": daily, "jma_text_tokyo": jma_text}
 
 
-def fetch_quotes(tickers):
+def fetch_quotes(tickers, recent=0):
+    """Last close vs previous close. recent>0 also returns the last N daily closes
+    with dates (used for futures, whose continuous contract can jump on a roll)."""
     import yfinance as yf  # lazy import so the module loads without yfinance installed
     out = []
     for t in tickers:
@@ -138,12 +173,17 @@ def fetch_quotes(tickers):
             h = yf.Ticker(t).history(period="7d", interval="1d")
             closes = h["Close"].dropna()
             price = float(closes.iloc[-1])
+            as_of = closes.index[-1].strftime("%Y-%m-%d")
+            extra = {"as_of": as_of}
+            if recent:
+                extra["recent"] = [{"date": ix.strftime("%Y-%m-%d"), "close": round(float(v), 2)}
+                                   for ix, v in closes.tail(recent).items()]
             if len(closes) < 2:
                 # e.g. first trading day after a ticker change: no previous close yet
                 out.append({
                     "ticker": t, "name": NAMES.get(t, t),
                     "price": round(price, 2), "prev_close": None,
-                    "change": None, "pct": None,
+                    "change": None, "pct": None, **extra,
                 })
                 continue
             prev = float(closes.iloc[-2])
@@ -152,11 +192,44 @@ def fetch_quotes(tickers):
             out.append({
                 "ticker": t, "name": NAMES.get(t, t),
                 "price": round(price, 2), "prev_close": round(prev, 2),
-                "change": round(chg, 2), "pct": round(pct, 2),
+                "change": round(chg, 2), "pct": round(pct, 2), **extra,
             })
         except Exception as e:
             out.append({"ticker": t, "name": NAMES.get(t, t), "error": str(e)})
     return out
+
+
+def parse_screen_quotes(quotes, n=3):
+    """Turn Yahoo screener quote dicts into the movers row format."""
+    out = []
+    for q in quotes[:n]:
+        pct = q.get("regularMarketChangePercent")
+        price = q.get("regularMarketPrice")
+        cap = q.get("marketCap")
+        out.append({
+            "ticker": q.get("symbol"),
+            "name": q.get("longName") or q.get("shortName") or q.get("symbol"),
+            "price": round(float(price), 2) if price is not None else None,
+            "pct": round(float(pct), 2) if pct is not None else None,
+            "market_cap_busd": round(cap / 1e9, 1) if cap else None,
+            "exchange": q.get("fullExchangeName"),
+        })
+    return out
+
+
+def fetch_movers_yahoo(n=3):
+    import yfinance as yf
+
+    def top(name):
+        res = yf.screen(name, count=max(n, 10))
+        return parse_screen_quotes(res.get("quotes", []), n)
+
+    return {
+        "source": "yahoo-screener",
+        "universe": SCREENER_UNIVERSE,
+        "gainers": top("day_gainers"),
+        "losers": top("day_losers"),
+    }
 
 
 def fetch_movers_fmp(key, n=3):
@@ -171,7 +244,8 @@ def fetch_movers_fmp(key, n=3):
             "price": i.get("price"), "pct": i.get("changesPercentage"),
         } for i in rows[:n]]
 
-    return {"gainers": top(f"{base}/gainers"), "losers": top(f"{base}/losers")}
+    return {"source": "fmp", "universe": "米国株（FMP）",
+            "gainers": top(f"{base}/gainers"), "losers": top(f"{base}/losers")}
 
 
 # ---- Main ----------------------------------------------------------------
@@ -193,20 +267,39 @@ def main():
     except Exception as e:
         errors.append(f"quotes: {e}")
 
+    commodities = None
+    try:
+        bz, bz_month = brent_front_ticker(now)
+        NAMES[bz] = f"ブレント原油（先物・{bz_month}限）"
+        brent = fetch_quotes([bz], recent=5)
+        if "error" in brent[0] or brent[0].get("pct") is None:
+            errors.append(f"commodities: {bz} unavailable, fell back to BZ=F")
+            brent = fetch_quotes(["BZ=F"], recent=5)
+        commodities = brent + fetch_quotes(["CL=F"], recent=5)
+    except Exception as e:
+        errors.append(f"commodities: {e}")
+
+    # Movers: FMP if a key is set, otherwise (or if FMP fails) the Yahoo screener.
     movers = None
     fmp_key = os.environ.get("FMP_API_KEY")
     if fmp_key:
         try:
             movers = fetch_movers_fmp(fmp_key)
         except Exception as e:
-            errors.append(f"movers: {e}")
+            errors.append(f"movers(fmp): {e}")
+    if movers is None:
+        try:
+            movers = fetch_movers_yahoo()
+        except Exception as e:
+            errors.append(f"movers(yahoo): {e}")
 
     payload = {
         "generated_at_jst": now.isoformat(timespec="seconds"),
         "generated_at_utc": now.astimezone(timezone.utc).isoformat(timespec="seconds"),
         "location": {"name": LOCATION_NAME, "lat": LAT, "lon": LON},
         "weather": weather,
-        "markets": {"indices": indices, "watchlist": watchlist, "movers": movers},
+        "markets": {"indices": indices, "watchlist": watchlist,
+                    "commodities": commodities, "movers": movers},
         "errors": errors,
     }
 
