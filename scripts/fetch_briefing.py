@@ -109,8 +109,24 @@ def parse_jma_tokyo_text(data, area_name="東京地方"):
 
 
 # ---- Network fetchers ----------------------------------------------------
+def get_with_retry(url, tries=3, timeout=30, **kw):
+    """GET with a few retries; Open-Meteo occasionally times out on the runner."""
+    last = None
+    for i in range(tries):
+        try:
+            r = requests.get(url, timeout=timeout, **kw)
+            r.raise_for_status()
+            return r
+        except Exception as e:
+            last = e
+            if i < tries - 1:
+                import time
+                time.sleep(5 * (i + 1))
+    raise last
+
+
 def fetch_weather():
-    om = requests.get(
+    om = get_with_retry(
         "https://api.open-meteo.com/v1/forecast",
         params={
             "latitude": LAT, "longitude": LON,
@@ -119,9 +135,7 @@ def fetch_weather():
             "timezone": "Asia/Tokyo",
             "forecast_days": 7,
         },
-        timeout=20,
     )
-    om.raise_for_status()
     daily = parse_open_meteo(om.json())
 
     jma_text = []
@@ -138,7 +152,9 @@ def fetch_weather():
     return {"source": "open-meteo + JMA", "daily": daily, "jma_text_tokyo": jma_text}
 
 
-def fetch_quotes(tickers):
+def fetch_quotes(tickers, recent=0):
+    """Last close vs previous close. recent>0 also returns the last N daily closes
+    with dates (used for futures, whose continuous contract can jump on a roll)."""
     import yfinance as yf  # lazy import so the module loads without yfinance installed
     out = []
     for t in tickers:
@@ -146,12 +162,17 @@ def fetch_quotes(tickers):
             h = yf.Ticker(t).history(period="7d", interval="1d")
             closes = h["Close"].dropna()
             price = float(closes.iloc[-1])
+            as_of = closes.index[-1].strftime("%Y-%m-%d")
+            extra = {"as_of": as_of}
+            if recent:
+                extra["recent"] = [{"date": ix.strftime("%Y-%m-%d"), "close": round(float(v), 2)}
+                                   for ix, v in closes.tail(recent).items()]
             if len(closes) < 2:
                 # e.g. first trading day after a ticker change: no previous close yet
                 out.append({
                     "ticker": t, "name": NAMES.get(t, t),
                     "price": round(price, 2), "prev_close": None,
-                    "change": None, "pct": None,
+                    "change": None, "pct": None, **extra,
                 })
                 continue
             prev = float(closes.iloc[-2])
@@ -160,7 +181,7 @@ def fetch_quotes(tickers):
             out.append({
                 "ticker": t, "name": NAMES.get(t, t),
                 "price": round(price, 2), "prev_close": round(prev, 2),
-                "change": round(chg, 2), "pct": round(pct, 2),
+                "change": round(chg, 2), "pct": round(pct, 2), **extra,
             })
         except Exception as e:
             out.append({"ticker": t, "name": NAMES.get(t, t), "error": str(e)})
@@ -237,7 +258,7 @@ def main():
 
     commodities = None
     try:
-        commodities = fetch_quotes(COMMODITIES)
+        commodities = fetch_quotes(COMMODITIES, recent=5)
     except Exception as e:
         errors.append(f"commodities: {e}")
 
