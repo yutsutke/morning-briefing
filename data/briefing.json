@@ -1,89 +1,12 @@
 {
-  "generated_at_jst": "2026-12-02T06:10:23+09:00",
-  "generated_at_utc": "2026-12-01T21:10:23+00:00",
+  "generated_at_jst": "2026-12-02T08:09:41+09:00",
+  "generated_at_utc": "2026-12-01T23:09:41+00:00",
   "location": {
     "name": "八王子",
     "lat": 35.66,
     "lon": 139.32
   },
-  "weather": {
-    "source": "open-meteo + JMA",
-    "daily": [
-      {
-        "date": "2026-12-02",
-        "wday": "水",
-        "tmax": 16.4,
-        "tmin": 7.3,
-        "pop": 16,
-        "code": 2,
-        "label": "晴れ時々曇り"
-      },
-      {
-        "date": "2026-12-03",
-        "wday": "木",
-        "tmax": 20.2,
-        "tmin": 9.2,
-        "pop": 8,
-        "code": 2,
-        "label": "晴れ時々曇り"
-      },
-      {
-        "date": "2026-12-04",
-        "wday": "金",
-        "tmax": 14.7,
-        "tmin": 7.2,
-        "pop": 0,
-        "code": 0,
-        "label": "快晴"
-      },
-      {
-        "date": "2026-12-05",
-        "wday": "土",
-        "tmax": 15.7,
-        "tmin": 4.0,
-        "pop": 0,
-        "code": 45,
-        "label": "霧"
-      },
-      {
-        "date": "2026-12-06",
-        "wday": "日",
-        "tmax": 16.2,
-        "tmin": 6.5,
-        "pop": 69,
-        "code": 51,
-        "label": "弱い霧雨"
-      },
-      {
-        "date": "2026-12-07",
-        "wday": "月",
-        "tmax": 13.1,
-        "tmin": 11.4,
-        "pop": 83,
-        "code": 80,
-        "label": "にわか雨"
-      },
-      {
-        "date": "2026-12-08",
-        "wday": "火",
-        "tmax": 20.4,
-        "tmin": 10.8,
-        "pop": 89,
-        "code": 80,
-        "label": "にわか雨"
-      }
-    ],
-    "jma_text_tokyo": [
-      {
-        "date": "2026-12-02",
-        "text": "晴れ昼前からくもり"
-      },
-      {
-        "date": "2026-12-03",
-        "text": "晴れ時々くもり"
-      }
-    ]
-  },
+  "weather": null,
   "markets": {
     "indices": [
       {
@@ -190,10 +113,10 @@
         {
           "ticker": "TSM",
           "name": "TSMC",
-          "price": 378.04,
+          "price": 378.32,
           "prev_close": 365.37,
-          "change": 12.67,
-          "pct": 3.47
+          "change": 12.95,
+          "pct": 3.54
         }
       ],
       "robotics": [
@@ -207,7 +130,82 @@
         }
       ]
     },
-    "movers": null
+    "commodities": [
+      {
+        "ticker": "BZ=F",
+        "name": "ブレント原油（先物）",
+        "price": 92.0,
+        "prev_close": 95.66,
+        "change": -3.66,
+        "pct": -3.83
+      },
+      {
+        "ticker": "CL=F",
+        "name": "WTI原油（先物）",
+        "price": 86.33,
+        "prev_close": 82.4,
+        "change": 3.93,
+        "pct": 4.77
+      }
+    ],
+    "movers": {
+      "source": "yahoo-screener",
+      "universe": "米国株・時価総額20億ドル以上・株価5ドル以上（Yahoo 定義済みスクリーナー）",
+      "gainers": [
+        {
+          "ticker": "BE",
+          "name": "Bloom Energy Corporation",
+          "price": 227.22,
+          "pct": 18.09,
+          "market_cap_busd": 67.2,
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "FRVO",
+          "name": "Fervo Energy Company",
+          "price": 11.97,
+          "pct": 17.7,
+          "market_cap_busd": 3.5,
+          "exchange": "NasdaqGS"
+        },
+        {
+          "ticker": "CBRS",
+          "name": "Cerebras Systems Inc.",
+          "price": 116.77,
+          "pct": 17.29,
+          "market_cap_busd": 28.4,
+          "exchange": "NasdaqGS"
+        }
+      ],
+      "losers": [
+        {
+          "ticker": "PCVX",
+          "name": "Vaxcyte, Inc.",
+          "price": 50.0,
+          "pct": -23.12,
+          "market_cap_busd": 7.9,
+          "exchange": "NasdaqGS"
+        },
+        {
+          "ticker": "RBRK",
+          "name": "Rubrik, Inc.",
+          "price": 100.85,
+          "pct": -13.6,
+          "market_cap_busd": 20.8,
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "CNR",
+          "name": "Core Natural Resources, Inc.",
+          "price": 74.55,
+          "pct": -11.05,
+          "market_cap_busd": 3.6,
+          "exchange": "NYSE"
+        }
+      ]
+    }
   },
-  "errors": []
+  "errors": [
+    "weather: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+  ]
 }
