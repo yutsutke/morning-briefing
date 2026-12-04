@@ -1,6 +1,6 @@
 {
-  "generated_at_jst": "2026-12-05T04:50:19+09:00",
-  "generated_at_utc": "2026-12-04T19:50:19+00:00",
+  "generated_at_jst": "2026-12-05T06:10:19+09:00",
+  "generated_at_utc": "2026-12-04T21:10:19+00:00",
   "location": {
     "name": "八王子",
     "lat": 35.66,
@@ -89,28 +89,28 @@
       {
         "ticker": "^GSPC",
         "name": "S&P 500",
-        "price": 7299.72,
+        "price": 7297.07,
         "prev_close": 7405.98,
-        "change": -106.26,
-        "pct": -1.43,
+        "change": -108.91,
+        "pct": -1.47,
         "as_of": "2026-12-04"
       },
       {
         "ticker": "^IXIC",
         "name": "NASDAQ総合",
-        "price": 24190.55,
+        "price": 24186.78,
         "prev_close": 24773.02,
-        "change": -582.47,
-        "pct": -2.35,
+        "change": -586.24,
+        "pct": -2.37,
         "as_of": "2026-12-04"
       },
       {
         "ticker": "^DJI",
         "name": "ダウ工業株30種",
-        "price": 50847.44,
+        "price": 50760.79,
         "prev_close": 51156.87,
-        "change": -309.43,
-        "pct": -0.6,
+        "change": -396.08,
+        "pct": -0.77,
         "as_of": "2026-12-04"
       }
     ],
@@ -119,55 +119,55 @@
         {
           "ticker": "RDW",
           "name": "Redwire",
-          "price": 6.95,
+          "price": 6.86,
           "prev_close": 7.34,
-          "change": -0.39,
-          "pct": -5.25,
+          "change": -0.48,
+          "pct": -6.54,
           "as_of": "2026-12-04"
         },
         {
           "ticker": "LUNR",
           "name": "Intuitive Machines",
-          "price": 10.67,
+          "price": 10.47,
           "prev_close": 11.24,
-          "change": -0.57,
-          "pct": -5.08,
+          "change": -0.77,
+          "pct": -6.85,
           "as_of": "2026-12-04"
         },
         {
           "ticker": "SPCX",
           "name": "SpaceX",
-          "price": 131.6,
+          "price": 132.01,
           "prev_close": 138.74,
-          "change": -7.14,
-          "pct": -5.15,
+          "change": -6.73,
+          "pct": -4.85,
           "as_of": "2026-12-04"
         },
         {
           "ticker": "VOYG",
           "name": "Voyager Technologies",
-          "price": 21.65,
+          "price": 21.41,
           "prev_close": 22.19,
-          "change": -0.54,
-          "pct": -2.43,
+          "change": -0.78,
+          "pct": -3.52,
           "as_of": "2026-12-04"
         },
         {
           "ticker": "RKLB",
           "name": "Rocket Lab",
-          "price": 57.12,
+          "price": 55.93,
           "prev_close": 60.13,
-          "change": -3.01,
-          "pct": -5.01,
+          "change": -4.2,
+          "pct": -6.98,
           "as_of": "2026-12-04"
         },
         {
           "ticker": "ASTS",
           "name": "AST SpaceMobile",
-          "price": 28.27,
+          "price": 27.94,
           "prev_close": 30.39,
-          "change": -2.12,
-          "pct": -6.98,
+          "change": -2.45,
+          "pct": -8.06,
           "as_of": "2026-12-04"
         }
       ],
@@ -175,37 +175,37 @@
         {
           "ticker": "NVDA",
           "name": "NVIDIA",
-          "price": 139.05,
+          "price": 138.81,
           "prev_close": 150.57,
-          "change": -11.52,
-          "pct": -7.65,
+          "change": -11.76,
+          "pct": -7.81,
           "as_of": "2026-12-04"
         },
         {
           "ticker": "MU",
           "name": "Micron",
-          "price": 736.44,
+          "price": 727.08,
           "prev_close": 761.1,
-          "change": -24.66,
-          "pct": -3.24,
+          "change": -34.02,
+          "pct": -4.47,
           "as_of": "2026-12-04"
         },
         {
           "ticker": "AVGO",
           "name": "Broadcom",
-          "price": 317.46,
+          "price": 317.18,
           "prev_close": 344.08,
-          "change": -26.62,
-          "pct": -7.74,
+          "change": -26.9,
+          "pct": -7.82,
           "as_of": "2026-12-04"
         },
         {
           "ticker": "TSM",
           "name": "TSMC",
-          "price": 359.81,
+          "price": 358.47,
           "prev_close": 376.05,
-          "change": -16.24,
-          "pct": -4.32,
+          "change": -17.58,
+          "pct": -4.67,
           "as_of": "2026-12-04"
         }
       ],
@@ -213,10 +213,10 @@
         {
           "ticker": "AGLT",
           "name": "Agility Robotics",
-          "price": 8.69,
+          "price": 8.54,
           "prev_close": 8.77,
-          "change": -0.08,
-          "pct": -0.86,
+          "change": -0.23,
+          "pct": -2.62,
           "as_of": "2026-12-04"
         }
       ]
@@ -225,10 +225,10 @@
       {
         "ticker": "BZG27.NYM",
         "name": "ブレント原油（先物・2027-02限）",
-        "price": 91.64,
+        "price": 91.63,
         "prev_close": 92.94,
-        "change": -1.3,
-        "pct": -1.4,
+        "change": -1.31,
+        "pct": -1.41,
         "as_of": "2026-12-04",
         "recent": [
           {
@@ -249,17 +249,17 @@
           },
           {
             "date": "2026-12-04",
-            "close": 91.64
+            "close": 91.63
           }
         ]
       },
       {
         "ticker": "CL=F",
         "name": "WTI原油（先物・期近）",
-        "price": 83.26,
+        "price": 83.23,
         "prev_close": 84.36,
-        "change": -1.1,
-        "pct": -1.3,
+        "change": -1.13,
+        "pct": -1.34,
         "as_of": "2026-12-04",
         "recent": [
           {
@@ -280,7 +280,7 @@
           },
           {
             "date": "2026-12-04",
-            "close": 83.26
+            "close": 83.23
           }
         ]
       }
@@ -292,25 +292,25 @@
         {
           "ticker": "ATRC",
           "name": "AtriCure, Inc.",
-          "price": 65.79,
-          "pct": 23.46,
+          "price": 66.02,
+          "pct": 23.89,
           "market_cap_busd": 3.4,
           "exchange": "NasdaqGM"
         },
         {
           "ticker": "S",
           "name": "SentinelOne, Inc.",
-          "price": 31.83,
-          "pct": 19.74,
+          "price": 31.89,
+          "pct": 19.98,
           "market_cap_busd": 11.1,
           "exchange": "NYSE"
         },
         {
           "ticker": "DOCU",
           "name": "DocuSign, Inc.",
-          "price": 87.81,
-          "pct": 14.45,
-          "market_cap_busd": 16.4,
+          "price": 88.28,
+          "pct": 15.07,
+          "market_cap_busd": 16.5,
           "exchange": "NasdaqGS"
         }
       ],
@@ -318,25 +318,25 @@
         {
           "ticker": "FRHC",
           "name": "Freedom Holdings Corp.",
-          "price": 121.76,
-          "pct": -30.67,
-          "market_cap_busd": 7.8,
+          "price": 131.01,
+          "pct": -25.4,
+          "market_cap_busd": 8.4,
           "exchange": "NasdaqCM"
         },
         {
           "ticker": "CBRS",
           "name": "Cerebras Systems Inc.",
-          "price": 108.04,
-          "pct": -15.61,
-          "market_cap_busd": 26.3,
+          "price": 105.36,
+          "pct": -17.71,
+          "market_cap_busd": 25.6,
           "exchange": "NasdaqGS"
         },
         {
           "ticker": "WULF",
           "name": "TeraWulf Inc.",
-          "price": 11.21,
-          "pct": -13.09,
-          "market_cap_busd": 5.6,
+          "price": 11.03,
+          "pct": -14.5,
+          "market_cap_busd": 5.5,
           "exchange": "NasdaqCM"
         }
       ]
