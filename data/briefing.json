@@ -1,6 +1,6 @@
 {
-  "generated_at_jst": "2026-12-06T10:16:05+09:00",
-  "generated_at_utc": "2026-12-06T01:16:05+00:00",
+  "generated_at_jst": "2026-12-07T04:50:17+09:00",
+  "generated_at_utc": "2026-12-06T19:50:17+00:00",
   "location": {
     "name": "八王子",
     "lat": 35.66,
@@ -10,77 +10,77 @@
     "source": "open-meteo + JMA",
     "daily": [
       {
-        "date": "2026-12-06",
-        "wday": "日",
-        "tmax": 14.5,
-        "tmin": 9.0,
+        "date": "2026-12-07",
+        "wday": "月",
+        "tmax": 12.5,
+        "tmin": 11.3,
         "pop": 100,
         "code": 53,
         "label": "霧雨"
       },
       {
-        "date": "2026-12-07",
-        "wday": "月",
-        "tmax": 12.3,
-        "tmin": 11.0,
-        "pop": 90,
-        "code": 63,
-        "label": "雨"
-      },
-      {
         "date": "2026-12-08",
         "wday": "火",
-        "tmax": 16.5,
-        "tmin": 10.9,
-        "pop": 96,
+        "tmax": 20.7,
+        "tmin": 10.6,
+        "pop": 100,
         "code": 63,
         "label": "雨"
       },
       {
         "date": "2026-12-09",
         "wday": "水",
-        "tmax": 13.1,
-        "tmin": 9.5,
-        "pop": 97,
-        "code": 53,
-        "label": "霧雨"
+        "tmax": 11.4,
+        "tmin": 8.7,
+        "pop": 99,
+        "code": 61,
+        "label": "弱い雨"
       },
       {
         "date": "2026-12-10",
         "wday": "木",
-        "tmax": 9.4,
-        "tmin": 7.3,
-        "pop": 88,
+        "tmax": 8.9,
+        "tmin": 7.6,
+        "pop": 86,
         "code": 51,
         "label": "弱い霧雨"
       },
       {
         "date": "2026-12-11",
         "wday": "金",
-        "tmax": 10.1,
-        "tmin": 7.0,
-        "pop": 37,
+        "tmax": 12.4,
+        "tmin": 8.9,
+        "pop": 24,
         "code": 51,
         "label": "弱い霧雨"
       },
       {
         "date": "2026-12-12",
         "wday": "土",
-        "tmax": 11.9,
-        "tmin": 8.3,
-        "pop": 47,
+        "tmax": 11.5,
+        "tmin": 6.4,
+        "pop": 51,
+        "code": 3,
+        "label": "曇り"
+      },
+      {
+        "date": "2026-12-13",
+        "wday": "日",
+        "tmax": 14.2,
+        "tmin": 5.8,
+        "pop": 14,
         "code": 3,
         "label": "曇り"
       }
     ],
     "jma_text_tokyo": [
       {
-        "date": "2026-12-06",
-        "text": "くもり朝から昼前雨"
+        "date": "2026-12-07",
+        "text": "くもり時々雨"
       },
       {
-        "date": "2026-12-07",
-        "text": "雨時々くもり"
+        "date": "2026-12-08",
+        "text": "くもり明け方まで雨"
       }
     ]
   },
