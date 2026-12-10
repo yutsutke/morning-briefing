@@ -1,6 +1,6 @@
 {
-  "generated_at_jst": "2026-12-10T06:10:21+09:00",
-  "generated_at_utc": "2026-12-09T21:10:21+00:00",
+  "generated_at_jst": "2026-12-10T17:35:05+09:00",
+  "generated_at_utc": "2026-12-10T08:35:05+00:00",
   "location": {
     "name": "八王子",
     "lat": 35.66,
@@ -12,75 +12,79 @@
       {
         "date": "2026-12-10",
         "wday": "木",
-        "tmax": 7.9,
-        "tmin": 6.5,
+        "tmax": 7.8,
+        "tmin": 6.4,
         "pop": 100,
-        "code": 61,
-        "label": "弱い雨"
+        "code": 63,
+        "label": "雨"
       },
       {
         "date": "2026-12-11",
         "wday": "金",
-        "tmax": 12.3,
-        "tmin": 7.3,
-        "pop": 80,
-        "code": 61,
-        "label": "弱い雨"
+        "tmax": 12.9,
+        "tmin": 7.5,
+        "pop": 92,
+        "code": 63,
+        "label": "雨"
       },
       {
         "date": "2026-12-12",
         "wday": "土",
-        "tmax": 13.2,
-        "tmin": 7.2,
-        "pop": 22,
-        "code": 2,
-        "label": "晴れ時々曇り"
+        "tmax": 13.1,
+        "tmin": 7.5,
+        "pop": 31,
+        "code": 3,
+        "label": "曇り"
       },
       {
         "date": "2026-12-13",
         "wday": "日",
-        "tmax": 10.8,
-        "tmin": 5.4,
-        "pop": 22,
-        "code": 45,
-        "label": "霧"
+        "tmax": 10.3,
+        "tmin": 6.6,
+        "pop": 17,
+        "code": 3,
+        "label": "曇り"
       },
       {
         "date": "2026-12-14",
         "wday": "月",
         "tmax": 9.6,
-        "tmin": 7.4,
-        "pop": 76,
-        "code": 55,
-        "label": "強い霧雨"
+        "tmin": 5.8,
+        "pop": 84,
+        "code": 51,
+        "label": "弱い霧雨"
       },
       {
         "date": "2026-12-15",
         "wday": "火",
-        "tmax": 8.1,
-        "tmin": 2.8,
-        "pop": 33,
-        "code": 3,
-        "label": "曇り"
+        "tmax": 7.5,
+        "tmin": 2.7,
+        "pop": 35,
+        "code": 2,
+        "label": "晴れ時々曇り"
       },
       {
         "date": "2026-12-16",
         "wday": "水",
-        "tmax": 8.4,
-        "tmin": 1.0,
+        "tmax": 9.5,
+        "tmin": -1.0,
         "pop": 18,
-        "code": 3,
-        "label": "曇り"
+        "code": 51,
+        "label": "弱い霧雨"
       }
     ],
     "jma_text_tokyo": [
       {
         "date": "2026-12-10",
-        "text": "雨昼前まで時々くもり"
+        "text": "雨"
       },
       {
         "date": "2026-12-11",
         "text": "くもり明け方まで雨"
+      },
+      {
+        "date": "2026-12-12",
+        "text": "くもり"
       }
     ]
   },
@@ -122,7 +126,7 @@
           "price": 6.89,
           "prev_close": 6.69,
           "change": 0.2,
-          "pct": 3.06,
+          "pct": 2.99,
           "as_of": "2026-12-09"
         },
         {
@@ -146,10 +150,10 @@
         {
           "ticker": "VOYG",
           "name": "Voyager Technologies",
-          "price": 21.15,
+          "price": 21.13,
           "prev_close": 21.25,
-          "change": -0.1,
-          "pct": -0.47,
+          "change": -0.12,
+          "pct": -0.56,
           "as_of": "2026-12-09"
         },
         {
@@ -202,10 +206,10 @@
         {
           "ticker": "TSM",
           "name": "TSMC",
-          "price": 341.2,
+          "price": 341.43,
           "prev_close": 337.64,
-          "change": 3.56,
-          "pct": 1.05,
+          "change": 3.79,
+          "pct": 1.12,
           "as_of": "2026-12-09"
         }
       ],
@@ -225,16 +229,12 @@
       {
         "ticker": "BZG27.NYM",
         "name": "ブレント原油（先物・2027-02限）",
-        "price": 89.92,
-        "prev_close": 90.75,
-        "change": -0.83,
-        "pct": -0.91,
-        "as_of": "2026-12-09",
+        "price": 89.57,
+        "prev_close": 89.7,
+        "change": -0.13,
+        "pct": -0.14,
+        "as_of": "2026-12-10",
         "recent": [
-          {
-            "date": "2026-12-03",
-            "close": 92.94
-          },
           {
             "date": "2026-12-04",
             "close": 91.63
@@ -249,23 +249,23 @@
           },
           {
             "date": "2026-12-09",
-            "close": 89.92
+            "close": 89.7
+          },
+          {
+            "date": "2026-12-10",
+            "close": 89.57
           }
         ]
       },
       {
         "ticker": "CL=F",
         "name": "WTI原油（先物・期近）",
-        "price": 82.2,
-        "prev_close": 82.29,
-        "change": -0.09,
-        "pct": -0.11,
-        "as_of": "2026-12-09",
+        "price": 81.76,
+        "prev_close": 82.01,
+        "change": -0.25,
+        "pct": -0.3,
+        "as_of": "2026-12-10",
         "recent": [
-          {
-            "date": "2026-12-03",
-            "close": 84.36
-          },
           {
             "date": "2026-12-04",
             "close": 83.15
@@ -280,7 +280,11 @@
           },
           {
             "date": "2026-12-09",
-            "close": 82.2
+            "close": 82.01
+          },
+          {
+            "date": "2026-12-10",
+            "close": 81.76
           }
         ]
       }
@@ -308,8 +312,8 @@
         {
           "ticker": "CHWY",
           "name": "Chewy, Inc.",
-          "price": 26.39,
-          "pct": 28.29,
+          "price": 26.38,
+          "pct": 28.25,
           "market_cap_busd": 10.6,
           "exchange": "NYSE"
         }
@@ -318,8 +322,8 @@
         {
           "ticker": "ORA",
           "name": "Ormat Technologies, Inc.",
-          "price": 81.87,
-          "pct": -9.65,
+          "price": 81.85,
+          "pct": -9.67,
           "market_cap_busd": 5.0,
           "exchange": "NYSE"
         },
