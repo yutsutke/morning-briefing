@@ -1,6 +1,6 @@
 {
-  "generated_at_jst": "2026-12-11T06:10:23+09:00",
-  "generated_at_utc": "2026-12-10T21:10:23+00:00",
+  "generated_at_jst": "2026-12-11T18:52:23+09:00",
+  "generated_at_utc": "2026-12-11T09:52:23+00:00",
   "location": {
     "name": "八王子",
     "lat": 35.66,
@@ -13,73 +13,77 @@
         "date": "2026-12-11",
         "wday": "金",
         "tmax": 12.3,
-        "tmin": 5.8,
-        "pop": 98,
+        "tmin": 6.1,
+        "pop": 100,
         "code": 51,
         "label": "弱い霧雨"
       },
       {
         "date": "2026-12-12",
         "wday": "土",
-        "tmax": 13.6,
-        "tmin": 5.6,
-        "pop": 22,
-        "code": 2,
-        "label": "晴れ時々曇り"
+        "tmax": 14.1,
+        "tmin": 5.5,
+        "pop": 63,
+        "code": 3,
+        "label": "曇り"
       },
       {
         "date": "2026-12-13",
         "wday": "日",
-        "tmax": 9.8,
-        "tmin": 3.5,
-        "pop": 6,
+        "tmax": 10.2,
+        "tmin": 4.0,
+        "pop": 34,
         "code": 3,
         "label": "曇り"
       },
       {
         "date": "2026-12-14",
         "wday": "月",
-        "tmax": 10.0,
-        "tmin": 6.6,
-        "pop": 90,
-        "code": 61,
-        "label": "弱い雨"
+        "tmax": 9.5,
+        "tmin": 4.8,
+        "pop": 82,
+        "code": 63,
+        "label": "雨"
       },
       {
         "date": "2026-12-15",
         "wday": "火",
-        "tmax": 7.5,
-        "tmin": 2.2,
-        "pop": 16,
+        "tmax": 7.8,
+        "tmin": 2.5,
+        "pop": 29,
         "code": 3,
         "label": "曇り"
       },
       {
         "date": "2026-12-16",
         "wday": "水",
-        "tmax": 8.6,
-        "tmin": -1.2,
-        "pop": 17,
+        "tmax": 9.2,
+        "tmin": -0.1,
+        "pop": 37,
         "code": 3,
         "label": "曇り"
       },
       {
         "date": "2026-12-17",
         "wday": "木",
-        "tmax": 10.3,
-        "tmin": 6.7,
-        "pop": 62,
-        "code": 80,
-        "label": "にわか雨"
+        "tmax": 9.5,
+        "tmin": 4.7,
+        "pop": 83,
+        "code": 51,
+        "label": "弱い霧雨"
       }
     ],
     "jma_text_tokyo": [
       {
         "date": "2026-12-11",
-        "text": "くもり所により明け方雨"
+        "text": "くもり"
       },
       {
         "date": "2026-12-12",
+        "text": "くもり"
+      },
+      {
+        "date": "2026-12-13",
         "text": "くもり"
       }
     ]
@@ -146,10 +150,10 @@
         {
           "ticker": "VOYG",
           "name": "Voyager Technologies",
-          "price": 21.28,
+          "price": 21.24,
           "prev_close": 21.13,
-          "change": 0.15,
-          "pct": 0.71,
+          "change": 0.11,
+          "pct": 0.52,
           "as_of": "2026-12-10"
         },
         {
@@ -202,10 +206,10 @@
         {
           "ticker": "TSM",
           "name": "TSMC",
-          "price": 324.27,
-          "prev_close": 341.43,
-          "change": -17.16,
-          "pct": -5.03,
+          "price": 324.26,
+          "prev_close": 340.37,
+          "change": -16.11,
+          "pct": -4.73,
           "as_of": "2026-12-10"
         }
       ],
@@ -225,16 +229,12 @@
       {
         "ticker": "BZG27.NYM",
         "name": "ブレント原油（先物・2027-02限）",
-        "price": 89.65,
-        "prev_close": 89.7,
-        "change": -0.05,
-        "pct": -0.06,
-        "as_of": "2026-12-10",
+        "price": 86.07,
+        "prev_close": 90.18,
+        "change": -4.11,
+        "pct": -4.56,
+        "as_of": "2026-12-11",
         "recent": [
-          {
-            "date": "2026-12-04",
-            "close": 91.63
-          },
           {
             "date": "2026-12-07",
             "close": 89.89
@@ -249,23 +249,23 @@
           },
           {
             "date": "2026-12-10",
-            "close": 89.65
+            "close": 90.18
+          },
+          {
+            "date": "2026-12-11",
+            "close": 86.07
           }
         ]
       },
       {
         "ticker": "CL=F",
         "name": "WTI原油（先物・期近）",
-        "price": 81.39,
-        "prev_close": 82.01,
-        "change": -0.62,
-        "pct": -0.76,
-        "as_of": "2026-12-10",
+        "price": 78.01,
+        "prev_close": 81.91,
+        "change": -3.9,
+        "pct": -4.76,
+        "as_of": "2026-12-11",
         "recent": [
-          {
-            "date": "2026-12-04",
-            "close": 83.15
-          },
           {
             "date": "2026-12-07",
             "close": 81.59
@@ -280,7 +280,11 @@
           },
           {
             "date": "2026-12-10",
-            "close": 81.39
+            "close": 81.91
+          },
+          {
+            "date": "2026-12-11",
+            "close": 78.01
           }
         ]
       }
@@ -300,16 +304,16 @@
         {
           "ticker": "SKYD",
           "name": "Skydance Corporation",
-          "price": 6.95,
-          "pct": 7.68,
+          "price": 6.93,
+          "pct": 7.44,
           "market_cap_busd": 35.0,
           "exchange": "NYSE"
         },
         {
           "ticker": "XPEV",
           "name": "XPeng Inc.",
-          "price": 8.55,
-          "pct": 7.28,
+          "price": 8.54,
+          "pct": 7.15,
           "market_cap_busd": 8.2,
           "exchange": "NYSE"
         }
@@ -318,16 +322,16 @@
         {
           "ticker": "BIRK",
           "name": "Birkenstock Holding plc",
-          "price": 25.0,
-          "pct": -23.06,
+          "price": 25.01,
+          "pct": -23.05,
           "market_cap_busd": 4.1,
           "exchange": "NYSE"
         },
         {
           "ticker": "UEC",
           "name": "Uranium Energy Corp.",
-          "price": 5.04,
-          "pct": -15.92,
+          "price": 5.05,
+          "pct": -15.83,
           "market_cap_busd": 2.5,
           "exchange": "NYSE American"
         },
