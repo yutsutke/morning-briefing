@@ -1,6 +1,6 @@
 {
-  "generated_at_jst": "2026-12-11T18:52:23+09:00",
-  "generated_at_utc": "2026-12-11T09:52:23+00:00",
+  "generated_at_jst": "2026-12-12T04:50:21+09:00",
+  "generated_at_utc": "2026-12-11T19:50:21+00:00",
   "location": {
     "name": "八王子",
     "lat": 35.66,
@@ -10,81 +10,77 @@
     "source": "open-meteo + JMA",
     "daily": [
       {
-        "date": "2026-12-11",
-        "wday": "金",
-        "tmax": 12.3,
-        "tmin": 6.1,
-        "pop": 100,
-        "code": 51,
-        "label": "弱い霧雨"
-      },
-      {
         "date": "2026-12-12",
         "wday": "土",
-        "tmax": 14.1,
+        "tmax": 13.8,
         "tmin": 5.5,
-        "pop": 63,
+        "pop": 30,
         "code": 3,
         "label": "曇り"
       },
       {
         "date": "2026-12-13",
         "wday": "日",
-        "tmax": 10.2,
-        "tmin": 4.0,
-        "pop": 34,
-        "code": 3,
-        "label": "曇り"
+        "tmax": 10.3,
+        "tmin": 4.1,
+        "pop": 47,
+        "code": 53,
+        "label": "霧雨"
       },
       {
         "date": "2026-12-14",
         "wday": "月",
-        "tmax": 9.5,
-        "tmin": 4.8,
-        "pop": 82,
-        "code": 63,
-        "label": "雨"
+        "tmax": 6.5,
+        "tmin": 4.2,
+        "pop": 88,
+        "code": 61,
+        "label": "弱い雨"
       },
       {
         "date": "2026-12-15",
         "wday": "火",
-        "tmax": 7.8,
-        "tmin": 2.5,
-        "pop": 29,
+        "tmax": 7.4,
+        "tmin": 3.0,
+        "pop": 16,
         "code": 3,
         "label": "曇り"
       },
       {
         "date": "2026-12-16",
         "wday": "水",
-        "tmax": 9.2,
-        "tmin": -0.1,
-        "pop": 37,
+        "tmax": 8.4,
+        "tmin": 0.5,
+        "pop": 22,
         "code": 3,
         "label": "曇り"
       },
       {
         "date": "2026-12-17",
         "wday": "木",
-        "tmax": 9.5,
-        "tmin": 4.7,
-        "pop": 83,
-        "code": 51,
-        "label": "弱い霧雨"
+        "tmax": 8.5,
+        "tmin": 3.5,
+        "pop": 78,
+        "code": 53,
+        "label": "霧雨"
+      },
+      {
+        "date": "2026-12-18",
+        "wday": "金",
+        "tmax": 14.7,
+        "tmin": 5.5,
+        "pop": 10,
+        "code": 45,
+        "label": "霧"
       }
     ],
     "jma_text_tokyo": [
-      {
-        "date": "2026-12-11",
-        "text": "くもり"
-      },
       {
         "date": "2026-12-12",
         "text": "くもり"
       },
       {
         "date": "2026-12-13",
-        "text": "くもり"
+        "text": "くもり夜遅く雨"
       }
     ]
   },
@@ -93,29 +89,29 @@
       {
         "ticker": "^GSPC",
         "name": "S&P 500",
-        "price": 7046.57,
-        "prev_close": 7258.07,
-        "change": -211.5,
-        "pct": -2.91,
-        "as_of": "2026-12-10"
+        "price": 7088.52,
+        "prev_close": 7046.57,
+        "change": 41.95,
+        "pct": 0.6,
+        "as_of": "2026-12-11"
       },
       {
         "ticker": "^IXIC",
         "name": "NASDAQ総合",
-        "price": 23334.34,
-        "prev_close": 24063.38,
-        "change": -729.04,
-        "pct": -3.03,
-        "as_of": "2026-12-10"
+        "price": 23622.88,
+        "prev_close": 23334.34,
+        "change": 288.54,
+        "pct": 1.24,
+        "as_of": "2026-12-11"
       },
       {
         "ticker": "^DJI",
         "name": "ダウ工業株30種",
-        "price": 49148.59,
-        "prev_close": 50735.17,
-        "change": -1586.58,
-        "pct": -3.13,
-        "as_of": "2026-12-10"
+        "price": 49164.07,
+        "prev_close": 49148.59,
+        "change": 15.48,
+        "pct": 0.03,
+        "as_of": "2026-12-11"
       }
     ],
     "watchlist": {
@@ -123,105 +119,105 @@
         {
           "ticker": "RDW",
           "name": "Redwire",
-          "price": 6.77,
-          "prev_close": 6.89,
-          "change": -0.12,
-          "pct": -1.74,
-          "as_of": "2026-12-10"
+          "price": 6.61,
+          "prev_close": 6.77,
+          "change": -0.16,
+          "pct": -2.36,
+          "as_of": "2026-12-11"
         },
         {
           "ticker": "LUNR",
           "name": "Intuitive Machines",
-          "price": 9.87,
-          "prev_close": 10.25,
-          "change": -0.38,
-          "pct": -3.71,
-          "as_of": "2026-12-10"
+          "price": 9.28,
+          "prev_close": 9.87,
+          "change": -0.59,
+          "pct": -5.96,
+          "as_of": "2026-12-11"
         },
         {
           "ticker": "SPCX",
           "name": "SpaceX",
-          "price": 139.22,
-          "prev_close": 137.98,
-          "change": 1.24,
-          "pct": 0.9,
-          "as_of": "2026-12-10"
+          "price": 140.57,
+          "prev_close": 139.22,
+          "change": 1.35,
+          "pct": 0.97,
+          "as_of": "2026-12-11"
         },
         {
           "ticker": "VOYG",
           "name": "Voyager Technologies",
-          "price": 21.24,
-          "prev_close": 21.13,
-          "change": 0.11,
-          "pct": 0.52,
-          "as_of": "2026-12-10"
+          "price": 21.01,
+          "prev_close": 21.24,
+          "change": -0.23,
+          "pct": -1.06,
+          "as_of": "2026-12-11"
         },
         {
           "ticker": "RKLB",
           "name": "Rocket Lab",
-          "price": 56.67,
-          "prev_close": 58.06,
-          "change": -1.39,
-          "pct": -2.39,
-          "as_of": "2026-12-10"
+          "price": 55.45,
+          "prev_close": 56.67,
+          "change": -1.22,
+          "pct": -2.15,
+          "as_of": "2026-12-11"
         },
         {
           "ticker": "ASTS",
           "name": "AST SpaceMobile",
-          "price": 24.93,
-          "prev_close": 26.92,
-          "change": -1.99,
-          "pct": -7.39,
-          "as_of": "2026-12-10"
+          "price": 23.81,
+          "prev_close": 24.93,
+          "change": -1.12,
+          "pct": -4.51,
+          "as_of": "2026-12-11"
         }
       ],
       "ai_semi": [
         {
           "ticker": "NVDA",
           "name": "NVIDIA",
-          "price": 125.57,
-          "prev_close": 132.82,
-          "change": -7.25,
-          "pct": -5.46,
-          "as_of": "2026-12-10"
+          "price": 128.74,
+          "prev_close": 125.57,
+          "change": 3.17,
+          "pct": 2.52,
+          "as_of": "2026-12-11"
         },
         {
           "ticker": "MU",
           "name": "Micron",
-          "price": 709.77,
-          "prev_close": 739.08,
-          "change": -29.31,
-          "pct": -3.97,
-          "as_of": "2026-12-10"
+          "price": 758.71,
+          "prev_close": 709.77,
+          "change": 48.94,
+          "pct": 6.9,
+          "as_of": "2026-12-11"
         },
         {
           "ticker": "AVGO",
           "name": "Broadcom",
-          "price": 322.66,
-          "prev_close": 316.37,
-          "change": 6.29,
-          "pct": 1.99,
-          "as_of": "2026-12-10"
+          "price": 351.24,
+          "prev_close": 322.66,
+          "change": 28.58,
+          "pct": 8.86,
+          "as_of": "2026-12-11"
         },
         {
           "ticker": "TSM",
           "name": "TSMC",
-          "price": 324.26,
-          "prev_close": 340.37,
-          "change": -16.11,
-          "pct": -4.73,
-          "as_of": "2026-12-10"
+          "price": 331.03,
+          "prev_close": 324.26,
+          "change": 6.77,
+          "pct": 2.09,
+          "as_of": "2026-12-11"
         }
       ],
       "robotics": [
         {
           "ticker": "AGLT",
           "name": "Agility Robotics",
-          "price": 9.13,
-          "prev_close": 9.72,
-          "change": -0.59,
-          "pct": -6.07,
-          "as_of": "2026-12-10"
+          "price": 10.39,
+          "prev_close": 9.13,
+          "change": 1.26,
+          "pct": 13.8,
+          "as_of": "2026-12-11"
         }
       ]
     },
@@ -229,10 +225,10 @@
       {
         "ticker": "BZG27.NYM",
         "name": "ブレント原油（先物・2027-02限）",
-        "price": 86.07,
+        "price": 84.52,
         "prev_close": 90.18,
-        "change": -4.11,
-        "pct": -4.56,
+        "change": -5.66,
+        "pct": -6.28,
         "as_of": "2026-12-11",
         "recent": [
           {
@@ -253,17 +249,17 @@
           },
           {
             "date": "2026-12-11",
-            "close": 86.07
+            "close": 84.52
           }
         ]
       },
       {
         "ticker": "CL=F",
         "name": "WTI原油（先物・期近）",
-        "price": 78.01,
+        "price": 77.01,
         "prev_close": 81.91,
-        "change": -3.9,
-        "pct": -4.76,
+        "change": -4.9,
+        "pct": -5.98,
         "as_of": "2026-12-11",
         "recent": [
           {
@@ -284,7 +280,7 @@
           },
           {
             "date": "2026-12-11",
-            "close": 78.01
+            "close": 77.01
           }
         ]
       }
@@ -294,53 +290,53 @@
       "universe": "米国株・時価総額20億ドル以上・株価5ドル以上（Yahoo 定義済みスクリーナー）",
       "gainers": [
         {
-          "ticker": "VKTX",
-          "name": "Viking Therapeutics, Inc.",
-          "price": 40.39,
-          "pct": 15.57,
-          "market_cap_busd": 5.2,
-          "exchange": "NasdaqCM"
+          "ticker": "TRLN",
+          "name": "Treeline Biosciences, Inc.",
+          "price": 30.91,
+          "pct": 16.55,
+          "market_cap_busd": 2.0,
+          "exchange": "NasdaqGM"
         },
         {
-          "ticker": "SKYD",
-          "name": "Skydance Corporation",
-          "price": 6.93,
-          "pct": 7.44,
-          "market_cap_busd": 35.0,
-          "exchange": "NYSE"
+          "ticker": "ULCC",
+          "name": "Frontier Group Holdings, Inc.",
+          "price": 9.35,
+          "pct": 16.15,
+          "market_cap_busd": 2.2,
+          "exchange": "NasdaqGS"
         },
         {
-          "ticker": "XPEV",
-          "name": "XPeng Inc.",
-          "price": 8.54,
-          "pct": 7.15,
-          "market_cap_busd": 8.2,
-          "exchange": "NYSE"
+          "ticker": "AGLT",
+          "name": "Agility Robotics, Inc.",
+          "price": 10.39,
+          "pct": 13.8,
+          "market_cap_busd": 2.5,
+          "exchange": "NasdaqGM"
         }
       ],
       "losers": [
         {
-          "ticker": "BIRK",
-          "name": "Birkenstock Holding plc",
-          "price": 25.01,
-          "pct": -23.05,
-          "market_cap_busd": 4.1,
+          "ticker": "GME",
+          "name": "GameStop Corp.",
+          "price": 21.29,
+          "pct": -15.64,
+          "market_cap_busd": 10.7,
           "exchange": "NYSE"
         },
         {
-          "ticker": "UEC",
-          "name": "Uranium Energy Corp.",
-          "price": 5.05,
-          "pct": -15.83,
-          "market_cap_busd": 2.5,
-          "exchange": "NYSE American"
+          "ticker": "FIZZ",
+          "name": "National Beverage Corp.",
+          "price": 35.22,
+          "pct": -11.1,
+          "market_cap_busd": 3.3,
+          "exchange": "NasdaqGS"
         },
         {
-          "ticker": "TEM",
-          "name": "Tempus AI, Inc.",
-          "price": 54.55,
-          "pct": -12.37,
-          "market_cap_busd": 10.9,
+          "ticker": "IREN",
+          "name": "IREN Limited",
+          "price": 12.38,
+          "pct": -9.86,
+          "market_cap_busd": 5.3,
           "exchange": "NasdaqGS"
         }
       ]
