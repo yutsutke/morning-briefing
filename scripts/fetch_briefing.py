@@ -46,8 +46,9 @@ ROBOTICS = ["AGLT"]
 # previous session's close, the same way the US numbers do.
 CN_INDICES = ["000001.SS", "399001.SZ", "000300.SS", "^HSI", "HSTECH.HK"]
 CN_BIGTECH = ["0700.HK", "9988.HK", "1810.HK", "1211.HK"]
+CN_AI = ["0100.HK", "2513.HK"]            # AI models: MiniMax, Zhipu (both listed 2026-01)
 CN_AI_SEMI = ["688981.SS", "688256.SS"]
-CN_ROBOTICS = ["9880.HK"]
+CN_ROBOTICS = ["9880.HK", "688836.SS", "2432.HK"]   # UBTech, Unitree (STAR, 2026-08), Dobot
 # Crude oil futures. WTI uses Yahoo's continuous CL=F. Brent's continuous BZ=F
 # splices the expired and new contracts on the roll (seen 2026-12-01: -3.8% shown
 # vs +4.8% actual), so Brent uses the explicit front-month contract instead.
@@ -74,6 +75,8 @@ NAMES = {
     "0700.HK": "テンセント", "9988.HK": "アリババ（香港）", "1810.HK": "シャオミ",
     "1211.HK": "BYD（香港）", "688981.SS": "SMIC（中芯国際・上海）",
     "688256.SS": "カンブリコン（寒武紀）", "9880.HK": "UBTech（優必選）",
+    "0100.HK": "MiniMax", "2513.HK": "智譜（Zhipu / Z.ai）",
+    "688836.SS": "Unitree（宇樹科技）", "2432.HK": "Dobot（越疆）",
     "BZ=F": "ブレント原油（先物・連続限月）", "CL=F": "WTI原油（先物・期近）",
 }
 
@@ -359,6 +362,7 @@ def main():
     try:
         china["indices"] = fetch_quotes(CN_INDICES)
         china["watchlist"] = {"bigtech": fetch_quotes(CN_BIGTECH),
+                              "ai": fetch_quotes(CN_AI),
                               "ai_semi": fetch_quotes(CN_AI_SEMI),
                               "robotics": fetch_quotes(CN_ROBOTICS)}
     except Exception as e:
