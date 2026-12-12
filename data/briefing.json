@@ -1,12 +1,93 @@
 {
-  "generated_at_jst": "2026-12-12T06:10:29+09:00",
-  "generated_at_utc": "2026-12-11T21:10:29+00:00",
+  "generated_at_jst": "2026-12-12T19:18:42+09:00",
+  "generated_at_utc": "2026-12-12T10:18:42+00:00",
   "location": {
     "name": "八王子",
     "lat": 35.66,
     "lon": 139.32
   },
-  "weather": null,
+  "weather": {
+    "source": "open-meteo + JMA",
+    "daily": [
+      {
+        "date": "2026-12-12",
+        "wday": "土",
+        "tmax": 12.9,
+        "tmin": 6.7,
+        "pop": 37,
+        "code": 3,
+        "label": "曇り"
+      },
+      {
+        "date": "2026-12-13",
+        "wday": "日",
+        "tmax": 9.6,
+        "tmin": 3.9,
+        "pop": 19,
+        "code": 53,
+        "label": "霧雨"
+      },
+      {
+        "date": "2026-12-14",
+        "wday": "月",
+        "tmax": 5.8,
+        "tmin": 4.8,
+        "pop": 100,
+        "code": 61,
+        "label": "弱い雨"
+      },
+      {
+        "date": "2026-12-15",
+        "wday": "火",
+        "tmax": 7.2,
+        "tmin": 3.6,
+        "pop": 4,
+        "code": 3,
+        "label": "曇り"
+      },
+      {
+        "date": "2026-12-16",
+        "wday": "水",
+        "tmax": 8.8,
+        "tmin": 2.4,
+        "pop": 14,
+        "code": 3,
+        "label": "曇り"
+      },
+      {
+        "date": "2026-12-17",
+        "wday": "木",
+        "tmax": 7.4,
+        "tmin": 3.0,
+        "pop": 71,
+        "code": 81,
+        "label": "やや強いにわか雨"
+      },
+      {
+        "date": "2026-12-18",
+        "wday": "金",
+        "tmax": 14.3,
+        "tmin": 3.4,
+        "pop": 2,
+        "code": 45,
+        "label": "霧"
+      }
+    ],
+    "jma_text_tokyo": [
+      {
+        "date": "2026-12-12",
+        "text": "くもり夜遅く晴れ"
+      },
+      {
+        "date": "2026-12-13",
+        "text": "くもり夜遅く雨"
+      },
+      {
+        "date": "2026-12-14",
+        "text": "くもり時々雨"
+      }
+    ]
+  },
   "markets": {
     "indices": [
       {
@@ -42,10 +123,10 @@
         {
           "ticker": "RDW",
           "name": "Redwire",
-          "price": 6.7,
+          "price": 6.69,
           "prev_close": 6.77,
-          "change": -0.07,
-          "pct": -1.04,
+          "change": -0.08,
+          "pct": -1.18,
           "as_of": "2026-12-11"
         },
         {
@@ -69,10 +150,10 @@
         {
           "ticker": "VOYG",
           "name": "Voyager Technologies",
-          "price": 21.34,
+          "price": 21.35,
           "prev_close": 21.24,
-          "change": 0.1,
-          "pct": 0.49,
+          "change": 0.11,
+          "pct": 0.52,
           "as_of": "2026-12-11"
         },
         {
@@ -125,10 +206,10 @@
         {
           "ticker": "TSM",
           "name": "TSMC",
-          "price": 330.64,
+          "price": 330.97,
           "prev_close": 324.26,
-          "change": 6.38,
-          "pct": 1.97,
+          "change": 6.71,
+          "pct": 2.07,
           "as_of": "2026-12-11"
         }
       ],
@@ -136,10 +217,10 @@
         {
           "ticker": "AGLT",
           "name": "Agility Robotics",
-          "price": 10.41,
+          "price": 10.42,
           "prev_close": 9.13,
-          "change": 1.28,
-          "pct": 14.07,
+          "change": 1.29,
+          "pct": 14.13,
           "as_of": "2026-12-11"
         }
       ]
@@ -148,10 +229,10 @@
       {
         "ticker": "BZG27.NYM",
         "name": "ブレント原油（先物・2027-02限）",
-        "price": 84.64,
+        "price": 84.77,
         "prev_close": 90.18,
-        "change": -5.54,
-        "pct": -6.14,
+        "change": -5.41,
+        "pct": -6.0,
         "as_of": "2026-12-11",
         "recent": [
           {
@@ -172,17 +253,17 @@
           },
           {
             "date": "2026-12-11",
-            "close": 84.64
+            "close": 84.77
           }
         ]
       },
       {
         "ticker": "CL=F",
         "name": "WTI原油（先物・期近）",
-        "price": 77.07,
+        "price": 77.2,
         "prev_close": 81.91,
-        "change": -4.84,
-        "pct": -5.91,
+        "change": -4.71,
+        "pct": -5.75,
         "as_of": "2026-12-11",
         "recent": [
           {
@@ -203,7 +284,7 @@
           },
           {
             "date": "2026-12-11",
-            "close": 77.07
+            "close": 77.2
           }
         ]
       }
@@ -218,7 +299,7 @@
           "price": 31.01,
           "pct": 16.93,
           "market_cap_busd": 2.0,
-          "exchange": "NasdaqGM"
+          "exchange": "NasdaqGS"
         },
         {
           "ticker": "AGLT",
@@ -241,8 +322,8 @@
         {
           "ticker": "GME",
           "name": "GameStop Corp.",
-          "price": 20.81,
-          "pct": -17.52,
+          "price": 20.8,
+          "pct": -17.56,
           "market_cap_busd": 10.5,
           "exchange": "NYSE"
         },
@@ -265,7 +346,5 @@
       ]
     }
   },
-  "errors": [
-    "weather: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=35.66&longitude=139.32&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_probability_max%2Cweathercode&timezone=Asia%2FTokyo&forecast_days=7"
-  ]
+  "errors": []
 }
