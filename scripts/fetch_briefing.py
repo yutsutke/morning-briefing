@@ -202,6 +202,11 @@ def fetch_quotes(tickers, recent=0):
         try:
             h = yf.Ticker(t).history(period="7d", interval="1d")
             closes = h["Close"].dropna()
+            if len(closes) < 2:
+                # Some China/HK indices (seen: 000300.SS, HSTECH.HK) come back with a
+                # single row for 7d; a longer window usually has the previous close.
+                h = yf.Ticker(t).history(period="1mo", interval="1d")
+                closes = h["Close"].dropna()
             price = float(closes.iloc[-1])
             as_of = closes.index[-1].strftime("%Y-%m-%d")
             extra = {"as_of": as_of}
