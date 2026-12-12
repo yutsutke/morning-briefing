@@ -12,6 +12,7 @@ Data sources (all keyless except the optional FMP key):
   - yfinance     : index levels + watchlist quotes + crude oil futures (Brent / WTI)
   - yfinance screener : US day gainers/losers (Yahoo predefined "day_gainers"/"day_losers")
   - FMP (optional): market gainers/losers, used instead of the screener if FMP_API_KEY is set
+  - yfinance custom screener : China A-shares (Shanghai/Shenzhen) and Hong Kong gainers/losers
 
 Design notes:
   - Fetch EVERYTHING every day. Day-of-week rules (skip Mon stock ranking,
@@ -40,6 +41,13 @@ SPACE = ["RDW", "LUNR", "SPCX", "VOYG", "RKLB", "ASTS"]
 AI_SEMI = ["NVDA", "MU", "AVGO", "TSM"]
 # Robotics: Agility Robotics (AGLT). Former SPAC CCXI; merger closed 2026-11-04, AGLT trading from 2026-11-05
 ROBOTICS = ["AGLT"]
+# ---- China / Hong Kong (edit freely) ------------------------------------
+# Markets close 16:00 China time (17:00 JST), so the 04:50 JST run sees the
+# previous session's close, the same way the US numbers do.
+CN_INDICES = ["000001.SS", "399001.SZ", "000300.SS", "^HSI", "HSTECH.HK"]
+CN_BIGTECH = ["0700.HK", "9988.HK", "1810.HK", "1211.HK"]
+CN_AI_SEMI = ["688981.SS", "688256.SS"]
+CN_ROBOTICS = ["9880.HK"]
 # Crude oil futures. WTI uses Yahoo's continuous CL=F. Brent's continuous BZ=F
 # splices the expired and new contracts on the roll (seen 2026-12-01: -3.8% shown
 # vs +4.8% actual), so Brent uses the explicit front-month contract instead.
@@ -61,12 +69,31 @@ NAMES = {
     "NVDA": "NVIDIA", "MU": "Micron",
     "AVGO": "Broadcom", "TSM": "TSMC",
     "AGLT": "Agility Robotics",
+    "000001.SS": "上海総合", "399001.SZ": "深セン成分", "000300.SS": "CSI300（滬深300）",
+    "^HSI": "ハンセン指数", "HSTECH.HK": "ハンセンテック指数",
+    "0700.HK": "テンセント", "9988.HK": "アリババ（香港）", "1810.HK": "シャオミ",
+    "1211.HK": "BYD（香港）", "688981.SS": "SMIC（中芯国際・上海）",
+    "688256.SS": "カンブリコン（寒武紀）", "9880.HK": "UBTech（優必選）",
     "BZ=F": "ブレント原油（先物・連続限月）", "CL=F": "WTI原油（先物・期近）",
 }
 
 # Universe of the Yahoo predefined screeners, written into the JSON so the
 # reader knows what the ranking covers (small caps are excluded).
 SCREENER_UNIVERSE = "米国株・時価総額20億ドル以上・株価5ドル以上（Yahoo 定義済みスクリーナー）"
+
+# China screeners (custom Yahoo queries). Market cap is in the local currency.
+# A-shares have daily price limits (±10%, ±20% on STAR/ChiNext), so several
+# stocks can tie at the limit; the top 3 is then just three of them.
+CN_SCREENS = {
+    "a_shares": {
+        "exchanges": ["SHH", "SHZ"], "min_cap": 1e10, "min_price": 1,
+        "universe": "中国A株（上海・深セン）・時価総額100億元以上・株価1元以上（値幅制限あり：±10%、科創板・創業板は±20%）",
+    },
+    "hk": {
+        "exchanges": ["HKG"], "min_cap": 1e10, "min_price": 1,
+        "universe": "香港株・時価総額100億香港ドル以上・株価1香港ドル以上",
+    },
+}
 
 # ---- Weather code map (WMO -> Japanese) ---------------------------------
 WMO = {
@@ -199,21 +226,55 @@ def fetch_quotes(tickers, recent=0):
     return out
 
 
-def parse_screen_quotes(quotes, n=3):
-    """Turn Yahoo screener quote dicts into the movers row format."""
+def parse_screen_quotes(quotes, n=3, local_currency=False):
+    """Turn Yahoo screener quote dicts into the movers row format.
+    local_currency=True (China/HK): market cap is in the quote's own currency,
+    so it goes under market_cap_b with a currency field instead of *_busd."""
     out = []
     for q in quotes[:n]:
         pct = q.get("regularMarketChangePercent")
         price = q.get("regularMarketPrice")
         cap = q.get("marketCap")
-        out.append({
+        row = {
             "ticker": q.get("symbol"),
             "name": q.get("longName") or q.get("shortName") or q.get("symbol"),
             "price": round(float(price), 2) if price is not None else None,
             "pct": round(float(pct), 2) if pct is not None else None,
-            "market_cap_busd": round(cap / 1e9, 1) if cap else None,
-            "exchange": q.get("fullExchangeName"),
-        })
+        }
+        if local_currency:
+            row["market_cap_b"] = round(cap / 1e9, 1) if cap else None
+            row["currency"] = q.get("currency")
+        else:
+            row["market_cap_busd"] = round(cap / 1e9, 1) if cap else None
+        row["exchange"] = q.get("fullExchangeName")
+        out.append(row)
+    return out
+
+
+def china_screen_query(exchanges, min_cap, min_price):
+    """Custom Yahoo screener query for one market (A-shares or Hong Kong)."""
+    from yfinance import EquityQuery
+    ex = (EquityQuery("eq", ["exchange", exchanges[0]]) if len(exchanges) == 1
+          else EquityQuery("is-in", ["exchange", *exchanges]))
+    return EquityQuery("and", [
+        ex,
+        EquityQuery("gte", ["intradaymarketcap", min_cap]),
+        EquityQuery("gte", ["intradayprice", min_price]),
+        EquityQuery("gt", ["dayvolume", 0]),   # skip halted stocks
+    ])
+
+
+def fetch_movers_china(n=3):
+    import yfinance as yf
+    out = {"source": "yahoo-screener(custom)"}
+    for key, cfg in CN_SCREENS.items():
+        q = china_screen_query(cfg["exchanges"], cfg["min_cap"], cfg["min_price"])
+
+        def top(asc):
+            res = yf.screen(q, size=max(n, 10), sortField="percentchange", sortAsc=asc)
+            return parse_screen_quotes(res.get("quotes", []), n, local_currency=True)
+
+        out[key] = {"universe": cfg["universe"], "gainers": top(False), "losers": top(True)}
     return out
 
 
@@ -293,13 +354,28 @@ def main():
         except Exception as e:
             errors.append(f"movers(yahoo): {e}")
 
+    # China / Hong Kong: same shape as the US block (indices, watchlist, movers).
+    china = {"indices": None, "watchlist": None, "movers": None}
+    try:
+        china["indices"] = fetch_quotes(CN_INDICES)
+        china["watchlist"] = {"bigtech": fetch_quotes(CN_BIGTECH),
+                              "ai_semi": fetch_quotes(CN_AI_SEMI),
+                              "robotics": fetch_quotes(CN_ROBOTICS)}
+    except Exception as e:
+        errors.append(f"china quotes: {e}")
+    try:
+        china["movers"] = fetch_movers_china()
+    except Exception as e:
+        errors.append(f"movers(china): {e}")
+
     payload = {
         "generated_at_jst": now.isoformat(timespec="seconds"),
         "generated_at_utc": now.astimezone(timezone.utc).isoformat(timespec="seconds"),
         "location": {"name": LOCATION_NAME, "lat": LAT, "lon": LON},
         "weather": weather,
         "markets": {"indices": indices, "watchlist": watchlist,
-                    "commodities": commodities, "movers": movers},
+                    "commodities": commodities, "movers": movers,
+                    "china": china},
         "errors": errors,
     }
 
