@@ -1,6 +1,6 @@
 {
-  "generated_at_jst": "2026-12-12T19:18:42+09:00",
-  "generated_at_utc": "2026-12-12T10:18:42+00:00",
+  "generated_at_jst": "2026-12-13T02:31:05+09:00",
+  "generated_at_utc": "2026-12-12T17:31:05+00:00",
   "location": {
     "name": "八王子",
     "lat": 35.66,
@@ -10,28 +10,19 @@
     "source": "open-meteo + JMA",
     "daily": [
       {
-        "date": "2026-12-12",
-        "wday": "土",
-        "tmax": 12.9,
-        "tmin": 6.7,
-        "pop": 37,
-        "code": 3,
-        "label": "曇り"
-      },
-      {
         "date": "2026-12-13",
         "wday": "日",
-        "tmax": 9.6,
-        "tmin": 3.9,
-        "pop": 19,
+        "tmax": 9.2,
+        "tmin": 4.5,
+        "pop": 49,
         "code": 53,
         "label": "霧雨"
       },
       {
         "date": "2026-12-14",
         "wday": "月",
-        "tmax": 5.8,
-        "tmin": 4.8,
+        "tmax": 7.4,
+        "tmin": 4.2,
         "pop": 100,
         "code": 61,
         "label": "弱い雨"
@@ -39,17 +30,17 @@
       {
         "date": "2026-12-15",
         "wday": "火",
-        "tmax": 7.2,
-        "tmin": 3.6,
+        "tmax": 7.0,
+        "tmin": 2.1,
         "pop": 4,
-        "code": 3,
-        "label": "曇り"
+        "code": 1,
+        "label": "晴れ"
       },
       {
         "date": "2026-12-16",
         "wday": "水",
-        "tmax": 8.8,
-        "tmin": 2.4,
+        "tmax": 7.9,
+        "tmin": 1.5,
         "pop": 14,
         "code": 3,
         "label": "曇り"
@@ -57,20 +48,29 @@
       {
         "date": "2026-12-17",
         "wday": "木",
-        "tmax": 7.4,
-        "tmin": 3.0,
-        "pop": 71,
-        "code": 81,
-        "label": "やや強いにわか雨"
+        "tmax": 10.1,
+        "tmin": 4.4,
+        "pop": 78,
+        "code": 53,
+        "label": "霧雨"
       },
       {
         "date": "2026-12-18",
         "wday": "金",
-        "tmax": 14.3,
-        "tmin": 3.4,
-        "pop": 2,
+        "tmax": 15.3,
+        "tmin": 4.8,
+        "pop": 1,
         "code": 45,
         "label": "霧"
+      },
+      {
+        "date": "2026-12-19",
+        "wday": "土",
+        "tmax": 11.7,
+        "tmin": 4.1,
+        "pop": 47,
+        "code": 51,
+        "label": "弱い霧雨"
       }
     ],
     "jma_text_tokyo": [
@@ -344,6 +344,289 @@
           "exchange": "NasdaqGS"
         }
       ]
+    },
+    "china": {
+      "indices": [
+        {
+          "ticker": "000001.SS",
+          "name": "上海総合",
+          "price": 3629.1,
+          "prev_close": 3652.71,
+          "change": -23.61,
+          "pct": -0.65,
+          "as_of": "2026-12-11"
+        },
+        {
+          "ticker": "399001.SZ",
+          "name": "深セン成分",
+          "price": 10684.36,
+          "prev_close": 10795.1,
+          "change": -110.74,
+          "pct": -1.03,
+          "as_of": "2026-12-11"
+        },
+        {
+          "ticker": "000300.SS",
+          "name": "CSI300（滬深300）",
+          "price": 3989.75,
+          "prev_close": null,
+          "change": null,
+          "pct": null,
+          "as_of": "2026-12-11"
+        },
+        {
+          "ticker": "^HSI",
+          "name": "ハンセン指数",
+          "price": 22227.41,
+          "prev_close": 22424.43,
+          "change": -197.02,
+          "pct": -0.88,
+          "as_of": "2026-12-11"
+        },
+        {
+          "ticker": "HSTECH.HK",
+          "name": "ハンセンテック指数",
+          "price": 3560.25,
+          "prev_close": null,
+          "change": null,
+          "pct": null,
+          "as_of": "2026-12-11"
+        }
+      ],
+      "watchlist": {
+        "bigtech": [
+          {
+            "ticker": "0700.HK",
+            "name": "テンセント",
+            "price": 347.2,
+            "prev_close": 349.4,
+            "change": -2.2,
+            "pct": -0.63,
+            "as_of": "2026-12-11"
+          },
+          {
+            "ticker": "9988.HK",
+            "name": "アリババ（香港）",
+            "price": 84.4,
+            "prev_close": 85.3,
+            "change": -0.9,
+            "pct": -1.06,
+            "as_of": "2026-12-11"
+          },
+          {
+            "ticker": "1810.HK",
+            "name": "シャオミ",
+            "price": 24.1,
+            "prev_close": 24.28,
+            "change": -0.18,
+            "pct": -0.74,
+            "as_of": "2026-12-11"
+          },
+          {
+            "ticker": "1211.HK",
+            "name": "BYD（香港）",
+            "price": 56.15,
+            "prev_close": 55.25,
+            "change": 0.9,
+            "pct": 1.63,
+            "as_of": "2026-12-11"
+          }
+        ],
+        "ai": [
+          {
+            "ticker": "0100.HK",
+            "name": "MiniMax",
+            "price": 227.6,
+            "prev_close": 186.4,
+            "change": 41.2,
+            "pct": 22.1,
+            "as_of": "2026-12-11"
+          },
+          {
+            "ticker": "2513.HK",
+            "name": "智譜（Zhipu / Z.ai）",
+            "price": 417.4,
+            "prev_close": 396.4,
+            "change": 21.0,
+            "pct": 5.3,
+            "as_of": "2026-12-11"
+          }
+        ],
+        "ai_semi": [
+          {
+            "ticker": "688981.SS",
+            "name": "SMIC（中芯国際・上海）",
+            "price": 119.34,
+            "prev_close": 127.0,
+            "change": -7.66,
+            "pct": -6.03,
+            "as_of": "2026-12-11"
+          },
+          {
+            "ticker": "688256.SS",
+            "name": "カンブリコン（寒武紀）",
+            "price": 1001.55,
+            "prev_close": 1019.39,
+            "change": -17.84,
+            "pct": -1.75,
+            "as_of": "2026-12-11"
+          }
+        ],
+        "robotics": [
+          {
+            "ticker": "9880.HK",
+            "name": "UBTech（優必選）",
+            "price": 63.1,
+            "prev_close": 62.85,
+            "change": 0.25,
+            "pct": 0.4,
+            "as_of": "2026-12-11"
+          },
+          {
+            "ticker": "688836.SS",
+            "name": "Unitree（宇樹科技）",
+            "price": 736.0,
+            "prev_close": 726.88,
+            "change": 9.12,
+            "pct": 1.25,
+            "as_of": "2026-12-11"
+          },
+          {
+            "ticker": "2432.HK",
+            "name": "Dobot（越疆）",
+            "price": 16.55,
+            "prev_close": 16.16,
+            "change": 0.39,
+            "pct": 2.41,
+            "as_of": "2026-12-11"
+          }
+        ]
+      },
+      "movers": {
+        "source": "yahoo-screener(custom)",
+        "a_shares": {
+          "universe": "中国A株（上海・深セン）・時価総額100億元以上・株価1元以上（値幅制限あり：±10%、科創板・創業板は±20%）",
+          "gainers": [
+            {
+              "ticker": "688798.SS",
+              "name": "Shanghai Awinic Technology Co.,Ltd.",
+              "price": 66.0,
+              "pct": 20.0,
+              "market_cap_b": 15.4,
+              "currency": "CNY",
+              "exchange": "Shanghai"
+            },
+            {
+              "ticker": "300766.SZ",
+              "name": "Merit Interactive Co.,Ltd.",
+              "price": 24.24,
+              "pct": 20.0,
+              "market_cap_b": 10.7,
+              "currency": "CNY",
+              "exchange": "Shenzhen"
+            },
+            {
+              "ticker": "300741.SZ",
+              "name": "Huabao Technology Co., Ltd.",
+              "price": 25.38,
+              "pct": 11.95,
+              "market_cap_b": 15.6,
+              "currency": "CNY",
+              "exchange": "Shenzhen"
+            }
+          ],
+          "losers": [
+            {
+              "ticker": "301316.SZ",
+              "name": "Hydsoft Technology Co.,Ltd.",
+              "price": 57.42,
+              "pct": -13.26,
+              "market_cap_b": 23.2,
+              "currency": "CNY",
+              "exchange": "Shenzhen"
+            },
+            {
+              "ticker": "002261.SZ",
+              "name": "Talkweb Information System Co.,Ltd.",
+              "price": 28.81,
+              "pct": -10.0,
+              "market_cap_b": 36.4,
+              "currency": "CNY",
+              "exchange": "Shenzhen"
+            },
+            {
+              "ticker": "600839.SS",
+              "name": "Sichuan Changhong Electric Co.,Ltd.",
+              "price": 7.88,
+              "pct": -9.94,
+              "market_cap_b": 36.4,
+              "currency": "CNY",
+              "exchange": "Shanghai"
+            }
+          ]
+        },
+        "hk": {
+          "universe": "香港株・時価総額100億香港ドル以上・株価1香港ドル以上",
+          "gainers": [
+            {
+              "ticker": "0100.HK",
+              "name": "MiniMax Group Inc.",
+              "price": 227.6,
+              "pct": 22.1,
+              "market_cap_b": 79.5,
+              "currency": "HKD",
+              "exchange": "HKSE"
+            },
+            {
+              "ticker": "0565.HK",
+              "name": "Art Group Holdings Limited",
+              "price": 3.9,
+              "pct": 10.18,
+              "market_cap_b": 10.5,
+              "currency": "HKD",
+              "exchange": "HKSE"
+            },
+            {
+              "ticker": "1879.HK",
+              "name": "Shanghai Xizhi Technology Co., Ltd.",
+              "price": 279.2,
+              "pct": 10.09,
+              "market_cap_b": 26.3,
+              "currency": "HKD",
+              "exchange": "HKSE"
+            }
+          ],
+          "losers": [
+            {
+              "ticker": "3757.HK",
+              "name": "RoboTechnik Intelligent Technology Co., Ltd.",
+              "price": 141.4,
+              "pct": -10.51,
+              "market_cap_b": 25.5,
+              "currency": "HKD",
+              "exchange": "HKSE"
+            },
+            {
+              "ticker": "2696.HK",
+              "name": "Shanghai Henlius Biotech, Inc.",
+              "price": 47.42,
+              "pct": -8.98,
+              "market_cap_b": 25.9,
+              "currency": "HKD",
+              "exchange": "HKSE"
+            },
+            {
+              "ticker": "6651.HK",
+              "name": "Beijing 51World Digital Twin Technology Co., Ltd.",
+              "price": 38.16,
+              "pct": -8.8,
+              "market_cap_b": 16.0,
+              "currency": "HKD",
+              "exchange": "HKSE"
+            }
+          ]
+        }
+      }
     }
   },
   "errors": []
