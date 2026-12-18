@@ -1,9 +1,9 @@
 name: morning-briefing
 
 on:
-  schedule:
-    # 04:50 JST every day = 19:50 UTC the previous day.
-    - cron: "50 19 * * *"
+  # 起動は Supabase の pg_cron から workflow_dispatch で行う（毎日 04:50 と 06:10 JST）。
+  # GitHub の schedule は最大20時間ほど遅れて余分に1回走り、米国株の終値を取引途中の値で
+  # 上書きしていたので、2026-12-18 に外した。
   workflow_dispatch: {}
 
 permissions:
