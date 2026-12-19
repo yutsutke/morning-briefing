@@ -1,6 +1,6 @@
 {
-  "generated_at_jst": "2026-12-20T04:50:27+09:00",
-  "generated_at_utc": "2026-12-19T19:50:27+00:00",
+  "generated_at_jst": "2026-12-20T06:10:22+09:00",
+  "generated_at_utc": "2026-12-19T21:10:22+00:00",
   "location": {
     "name": "八王子",
     "lat": 35.66,
@@ -565,6 +565,15 @@
           "universe": "香港株・時価総額100億香港ドル以上・株価1香港ドル以上",
           "gainers": [
             {
+              "ticker": "6800.HK",
+              "name": "RAYSON",
+              "price": 313.0,
+              "pct": 43.58,
+              "market_cap_b": 33.4,
+              "currency": "HKD",
+              "exchange": "HKSE"
+            },
+            {
               "ticker": "2272.HK",
               "name": "Keytop Parking Inc.",
               "price": 458.0,
@@ -579,15 +588,6 @@
               "price": 29.08,
               "pct": 10.4,
               "market_cap_b": 17.5,
-              "currency": "HKD",
-              "exchange": "HKSE"
-            },
-            {
-              "ticker": "2525.HK",
-              "name": "Hesai Group",
-              "price": 15.78,
-              "pct": 9.13,
-              "market_cap_b": 19.7,
               "currency": "HKD",
               "exchange": "HKSE"
             }
