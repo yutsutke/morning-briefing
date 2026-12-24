@@ -1,6 +1,6 @@
 {
-  "generated_at_jst": "2026-12-24T06:10:21+09:00",
-  "generated_at_utc": "2026-12-23T21:10:21+00:00",
+  "generated_at_jst": "2026-12-25T04:50:26+09:00",
+  "generated_at_utc": "2026-12-24T19:50:26+00:00",
   "location": {
     "name": "八王子",
     "lat": 35.66,
@@ -10,19 +10,10 @@
     "source": "open-meteo + JMA",
     "daily": [
       {
-        "date": "2026-12-24",
-        "wday": "木",
-        "tmax": 14.7,
-        "tmin": 5.1,
-        "pop": 100,
-        "code": 63,
-        "label": "雨"
-      },
-      {
         "date": "2026-12-25",
         "wday": "金",
-        "tmax": 5.6,
-        "tmin": 2.9,
+        "tmax": 6.0,
+        "tmin": 3.0,
         "pop": 100,
         "code": 63,
         "label": "雨"
@@ -30,25 +21,25 @@
       {
         "date": "2026-12-26",
         "wday": "土",
-        "tmax": 8.1,
-        "tmin": 0.6,
-        "pop": 94,
-        "code": 51,
-        "label": "弱い霧雨"
+        "tmax": 6.8,
+        "tmin": 0.4,
+        "pop": 100,
+        "code": 3,
+        "label": "曇り"
       },
       {
         "date": "2026-12-27",
         "wday": "日",
-        "tmax": 3.0,
-        "tmin": -4.1,
-        "pop": 59,
-        "code": 71,
-        "label": "弱い雪"
+        "tmax": 5.9,
+        "tmin": -1.9,
+        "pop": 45,
+        "code": 1,
+        "label": "晴れ"
       },
       {
         "date": "2026-12-28",
         "wday": "月",
-        "tmax": 6.8,
+        "tmax": 6.0,
         "tmin": -5.0,
         "pop": 0,
         "code": 0,
@@ -57,30 +48,39 @@
       {
         "date": "2026-12-29",
         "wday": "火",
-        "tmax": 8.1,
-        "tmin": -2.8,
-        "pop": 6,
+        "tmax": 9.0,
+        "tmin": -2.6,
+        "pop": 0,
         "code": 0,
         "label": "快晴"
       },
       {
         "date": "2026-12-30",
         "wday": "水",
-        "tmax": 9.0,
-        "tmin": -2.6,
-        "pop": 8,
-        "code": 3,
-        "label": "曇り"
+        "tmax": 8.4,
+        "tmin": -2.3,
+        "pop": 2,
+        "code": 2,
+        "label": "晴れ時々曇り"
+      },
+      {
+        "date": "2026-12-31",
+        "wday": "木",
+        "tmax": 2.4,
+        "tmin": -0.6,
+        "pop": 17,
+        "code": 73,
+        "label": "雪"
       }
     ],
     "jma_text_tokyo": [
       {
-        "date": "2026-12-24",
-        "text": "晴れ時々くもり明け方まで雨"
+        "date": "2026-12-25",
+        "text": "雨朝晩くもり"
       },
       {
-        "date": "2026-12-25",
-        "text": "くもり朝から夕方雨"
+        "date": "2026-12-26",
+        "text": "晴れ昼過ぎからくもり所により雪"
       }
     ]
   },
@@ -89,29 +89,29 @@
       {
         "ticker": "^GSPC",
         "name": "S&P 500",
-        "price": 7378.44,
-        "prev_close": 7349.16,
-        "change": 29.28,
-        "pct": 0.4,
-        "as_of": "2026-12-23"
+        "price": 7430.93,
+        "prev_close": 7378.44,
+        "change": 52.49,
+        "pct": 0.71,
+        "as_of": "2026-12-24"
       },
       {
         "ticker": "^IXIC",
         "name": "NASDAQ総合",
-        "price": 25028.96,
-        "prev_close": 25017.28,
-        "change": 11.68,
-        "pct": 0.05,
-        "as_of": "2026-12-23"
+        "price": 25187.15,
+        "prev_close": 25028.96,
+        "change": 158.19,
+        "pct": 0.63,
+        "as_of": "2026-12-24"
       },
       {
         "ticker": "^DJI",
         "name": "ダウ工業株30種",
-        "price": 50106.46,
-        "prev_close": 49799.83,
-        "change": 306.63,
-        "pct": 0.62,
-        "as_of": "2026-12-23"
+        "price": 50539.15,
+        "prev_close": 50106.46,
+        "change": 432.69,
+        "pct": 0.86,
+        "as_of": "2026-12-24"
       }
     ],
     "watchlist": {
@@ -119,105 +119,105 @@
         {
           "ticker": "RDW",
           "name": "Redwire",
-          "price": 6.29,
-          "prev_close": 6.82,
-          "change": -0.53,
-          "pct": -7.77,
-          "as_of": "2026-12-23"
+          "price": 6.32,
+          "prev_close": 6.28,
+          "change": 0.04,
+          "pct": 0.64,
+          "as_of": "2026-12-24"
         },
         {
           "ticker": "LUNR",
           "name": "Intuitive Machines",
-          "price": 10.11,
-          "prev_close": 11.2,
-          "change": -1.09,
-          "pct": -9.73,
-          "as_of": "2026-12-23"
+          "price": 10.08,
+          "prev_close": 10.11,
+          "change": -0.03,
+          "pct": -0.3,
+          "as_of": "2026-12-24"
         },
         {
           "ticker": "SPCX",
           "name": "SpaceX",
-          "price": 154.91,
-          "prev_close": 151.77,
-          "change": 3.14,
-          "pct": 2.07,
-          "as_of": "2026-12-23"
+          "price": 155.15,
+          "prev_close": 154.91,
+          "change": 0.24,
+          "pct": 0.15,
+          "as_of": "2026-12-24"
         },
         {
           "ticker": "VOYG",
           "name": "Voyager Technologies",
-          "price": 22.93,
-          "prev_close": 23.71,
-          "change": -0.78,
-          "pct": -3.29,
-          "as_of": "2026-12-23"
+          "price": 23.05,
+          "prev_close": 22.93,
+          "change": 0.12,
+          "pct": 0.52,
+          "as_of": "2026-12-24"
         },
         {
           "ticker": "RKLB",
           "name": "Rocket Lab",
-          "price": 57.4,
-          "prev_close": 61.12,
-          "change": -3.72,
-          "pct": -6.09,
-          "as_of": "2026-12-23"
+          "price": 56.44,
+          "prev_close": 57.4,
+          "change": -0.96,
+          "pct": -1.66,
+          "as_of": "2026-12-24"
         },
         {
           "ticker": "ASTS",
           "name": "AST SpaceMobile",
-          "price": 28.56,
-          "prev_close": 32.83,
-          "change": -4.27,
-          "pct": -13.01,
-          "as_of": "2026-12-23"
+          "price": 27.83,
+          "prev_close": 28.56,
+          "change": -0.73,
+          "pct": -2.56,
+          "as_of": "2026-12-24"
         }
       ],
       "ai_semi": [
         {
           "ticker": "NVDA",
           "name": "NVIDIA",
-          "price": 140.81,
-          "prev_close": 141.44,
-          "change": -0.63,
-          "pct": -0.45,
-          "as_of": "2026-12-23"
+          "price": 141.83,
+          "prev_close": 140.81,
+          "change": 1.02,
+          "pct": 0.72,
+          "as_of": "2026-12-24"
         },
         {
           "ticker": "MU",
           "name": "Micron",
-          "price": 771.03,
-          "prev_close": 800.0,
-          "change": -28.97,
-          "pct": -3.62,
-          "as_of": "2026-12-23"
+          "price": 760.19,
+          "prev_close": 771.03,
+          "change": -10.84,
+          "pct": -1.41,
+          "as_of": "2026-12-24"
         },
         {
           "ticker": "AVGO",
           "name": "Broadcom",
-          "price": 399.65,
-          "prev_close": 399.79,
-          "change": -0.14,
-          "pct": -0.04,
-          "as_of": "2026-12-23"
+          "price": 398.38,
+          "prev_close": 399.65,
+          "change": -1.27,
+          "pct": -0.32,
+          "as_of": "2026-12-24"
         },
         {
           "ticker": "TSM",
           "name": "TSMC",
-          "price": 349.74,
-          "prev_close": 358.04,
-          "change": -8.3,
-          "pct": -2.32,
-          "as_of": "2026-12-23"
+          "price": 348.11,
+          "prev_close": 349.85,
+          "change": -1.74,
+          "pct": -0.5,
+          "as_of": "2026-12-24"
         }
       ],
       "robotics": [
         {
           "ticker": "AGLT",
           "name": "Agility Robotics",
-          "price": 14.54,
-          "prev_close": 16.17,
-          "change": -1.63,
-          "pct": -10.08,
-          "as_of": "2026-12-23"
+          "price": 17.86,
+          "prev_close": 14.54,
+          "change": 3.32,
+          "pct": 22.83,
+          "as_of": "2026-12-24"
         }
       ]
     },
@@ -225,16 +225,12 @@
       {
         "ticker": "BZG27.NYM",
         "name": "ブレント原油（先物・2027-02限）",
-        "price": 90.65,
-        "prev_close": 93.9,
-        "change": -3.25,
-        "pct": -3.46,
-        "as_of": "2026-12-23",
+        "price": 90.8,
+        "prev_close": 90.65,
+        "change": 0.15,
+        "pct": 0.17,
+        "as_of": "2026-12-24",
         "recent": [
-          {
-            "date": "2026-12-17",
-            "close": 89.66
-          },
           {
             "date": "2026-12-18",
             "close": 90.02
@@ -250,22 +246,22 @@
           {
             "date": "2026-12-23",
             "close": 90.65
+          },
+          {
+            "date": "2026-12-24",
+            "close": 90.8
           }
         ]
       },
       {
         "ticker": "CL=F",
         "name": "WTI原油（先物・期近）",
-        "price": 81.4,
-        "prev_close": 84.34,
-        "change": -2.94,
-        "pct": -3.49,
-        "as_of": "2026-12-23",
+        "price": 80.93,
+        "prev_close": 81.29,
+        "change": -0.36,
+        "pct": -0.44,
+        "as_of": "2026-12-24",
         "recent": [
-          {
-            "date": "2026-12-17",
-            "close": 81.51
-          },
           {
             "date": "2026-12-18",
             "close": 81.25
@@ -280,7 +276,11 @@
           },
           {
             "date": "2026-12-23",
-            "close": 81.4
+            "close": 81.29
+          },
+          {
+            "date": "2026-12-24",
+            "close": 80.93
           }
         ]
       }
@@ -290,53 +290,53 @@
       "universe": "米国株・時価総額20億ドル以上・株価5ドル以上（Yahoo 定義済みスクリーナー）",
       "gainers": [
         {
-          "ticker": "SA",
-          "name": "Seabridge Gold Inc.",
-          "price": 24.64,
-          "pct": 14.5,
+          "ticker": "AGLT",
+          "name": "Agility Robotics, Inc.",
+          "price": 17.86,
+          "pct": 22.83,
+          "market_cap_busd": 4.3,
+          "exchange": "NasdaqGM"
+        },
+        {
+          "ticker": "MAAS",
+          "name": "Maase Inc.",
+          "price": 24.3,
+          "pct": 18.94,
+          "market_cap_busd": 10.7,
+          "exchange": "NasdaqGM"
+        },
+        {
+          "ticker": "LYCA",
+          "name": "Lycia Therapeutics, Inc.",
+          "price": 46.81,
+          "pct": 10.19,
           "market_cap_busd": 2.7,
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "ALM",
-          "name": "Almonty Industries Inc.",
-          "price": 9.21,
-          "pct": 10.3,
-          "market_cap_busd": 2.6,
-          "exchange": "NasdaqCM"
-        },
-        {
-          "ticker": "ANT",
-          "name": "Anthropic, PBC",
-          "price": 152.91,
-          "pct": 10.92,
-          "market_cap_busd": 2043.9,
           "exchange": "NasdaqGS"
         }
       ],
       "losers": [
         {
-          "ticker": "AGLT",
-          "name": "Agility Robotics, Inc.",
-          "price": 14.54,
-          "pct": -8.09,
-          "market_cap_busd": 3.5,
-          "exchange": "NasdaqGM"
+          "ticker": "ATEX",
+          "name": "Anterix Inc.",
+          "price": 105.66,
+          "pct": -5.45,
+          "market_cap_busd": 2.1,
+          "exchange": "NasdaqCM"
         },
         {
-          "ticker": "BRVE",
-          "name": "Braveheart Bio, Inc.",
-          "price": 32.85,
-          "pct": -7.05,
-          "market_cap_busd": 2.7,
-          "exchange": "NasdaqGM"
+          "ticker": "VSAT",
+          "name": "Viasat, Inc.",
+          "price": 60.96,
+          "pct": -4.63,
+          "market_cap_busd": 8.5,
+          "exchange": "NasdaqGS"
         },
         {
-          "ticker": "WIX",
-          "name": "Wix.com Ltd.",
-          "price": 56.46,
-          "pct": -6.74,
-          "market_cap_busd": 2.4,
+          "ticker": "MXL",
+          "name": "MaxLinear, Inc.",
+          "price": 47.25,
+          "pct": -4.39,
+          "market_cap_busd": 4.3,
           "exchange": "NasdaqGS"
         }
       ]
@@ -346,47 +346,47 @@
         {
           "ticker": "000001.SS",
           "name": "上海総合",
-          "price": 3624.26,
-          "prev_close": 3619.74,
-          "change": 4.52,
-          "pct": 0.12,
-          "as_of": "2026-12-21"
+          "price": 3578.63,
+          "prev_close": 3603.06,
+          "change": -24.43,
+          "pct": -0.68,
+          "as_of": "2026-12-23"
         },
         {
           "ticker": "399001.SZ",
           "name": "深セン成分",
-          "price": 10833.03,
-          "prev_close": 10722.55,
-          "change": 110.48,
-          "pct": 1.03,
-          "as_of": "2026-12-21"
+          "price": 10437.29,
+          "prev_close": 10621.37,
+          "change": -184.08,
+          "pct": -1.73,
+          "as_of": "2026-12-23"
         },
         {
           "ticker": "000300.SS",
           "name": "CSI300（滬深300）",
-          "price": 3929.45,
+          "price": 3929.5,
           "prev_close": null,
           "change": null,
           "pct": null,
-          "as_of": "2026-12-23"
+          "as_of": "2026-12-24"
         },
         {
           "ticker": "^HSI",
           "name": "ハンセン指数",
-          "price": 22214.8,
-          "prev_close": 22006.64,
-          "change": 208.16,
-          "pct": 0.95,
-          "as_of": "2026-12-21"
+          "price": 22593.49,
+          "prev_close": 22230.68,
+          "change": 362.81,
+          "pct": 1.63,
+          "as_of": "2026-12-23"
         },
         {
           "ticker": "HSTECH.HK",
           "name": "ハンセンテック指数",
-          "price": 3592.58,
+          "price": 3621.78,
           "prev_close": null,
           "change": null,
           "pct": null,
-          "as_of": "2026-12-23"
+          "as_of": "2026-12-24"
         }
       ],
       "watchlist": {
@@ -394,107 +394,107 @@
           {
             "ticker": "0700.HK",
             "name": "テンセント",
-            "price": 344.6,
-            "prev_close": 349.4,
-            "change": -4.8,
-            "pct": -1.37,
-            "as_of": "2026-12-22"
+            "price": 360.6,
+            "prev_close": 344.6,
+            "change": 16.0,
+            "pct": 4.64,
+            "as_of": "2026-12-23"
           },
           {
             "ticker": "9988.HK",
             "name": "アリババ（香港）",
-            "price": 81.5,
-            "prev_close": 84.45,
-            "change": -2.95,
-            "pct": -3.49,
-            "as_of": "2026-12-22"
+            "price": 83.85,
+            "prev_close": 81.5,
+            "change": 2.35,
+            "pct": 2.88,
+            "as_of": "2026-12-23"
           },
           {
             "ticker": "1810.HK",
             "name": "シャオミ",
-            "price": 24.46,
-            "prev_close": 24.7,
-            "change": -0.24,
-            "pct": -0.97,
-            "as_of": "2026-12-22"
+            "price": 24.7,
+            "prev_close": 24.46,
+            "change": 0.24,
+            "pct": 0.98,
+            "as_of": "2026-12-23"
           },
           {
             "ticker": "1211.HK",
             "name": "BYD（香港）",
-            "price": 56.15,
-            "prev_close": 56.3,
-            "change": -0.15,
-            "pct": -0.27,
-            "as_of": "2026-12-22"
+            "price": 56.55,
+            "prev_close": 56.15,
+            "change": 0.4,
+            "pct": 0.71,
+            "as_of": "2026-12-23"
           }
         ],
         "ai": [
           {
             "ticker": "0100.HK",
             "name": "MiniMax",
-            "price": 226.6,
-            "prev_close": 247.6,
-            "change": -21.0,
-            "pct": -8.48,
-            "as_of": "2026-12-22"
+            "price": 241.0,
+            "prev_close": 226.6,
+            "change": 14.4,
+            "pct": 6.35,
+            "as_of": "2026-12-23"
           },
           {
             "ticker": "2513.HK",
             "name": "智譜（Zhipu / Z.ai）",
-            "price": 486.4,
-            "prev_close": 565.0,
-            "change": -78.6,
-            "pct": -13.91,
-            "as_of": "2026-12-22"
+            "price": 452.6,
+            "prev_close": 486.4,
+            "change": -33.8,
+            "pct": -6.95,
+            "as_of": "2026-12-23"
           }
         ],
         "ai_semi": [
           {
             "ticker": "688981.SS",
             "name": "SMIC（中芯国際・上海）",
-            "price": 115.85,
-            "prev_close": 117.25,
-            "change": -1.4,
-            "pct": -1.19,
-            "as_of": "2026-12-22"
+            "price": 111.6,
+            "prev_close": 115.85,
+            "change": -4.25,
+            "pct": -3.67,
+            "as_of": "2026-12-23"
           },
           {
             "ticker": "688256.SS",
             "name": "カンブリコン（寒武紀）",
-            "price": 900.0,
-            "prev_close": 916.45,
-            "change": -16.45,
-            "pct": -1.79,
-            "as_of": "2026-12-22"
+            "price": 895.0,
+            "prev_close": 900.0,
+            "change": -5.0,
+            "pct": -0.56,
+            "as_of": "2026-12-23"
           }
         ],
         "robotics": [
           {
             "ticker": "9880.HK",
             "name": "UBTech（優必選）",
-            "price": 76.55,
-            "prev_close": 78.5,
-            "change": -1.95,
-            "pct": -2.48,
-            "as_of": "2026-12-22"
+            "price": 73.35,
+            "prev_close": 76.55,
+            "change": -3.2,
+            "pct": -4.18,
+            "as_of": "2026-12-23"
           },
           {
             "ticker": "688836.SS",
             "name": "Unitree（宇樹科技）",
-            "price": 698.0,
-            "prev_close": 717.0,
-            "change": -19.0,
-            "pct": -2.65,
-            "as_of": "2026-12-22"
+            "price": 669.99,
+            "prev_close": 698.0,
+            "change": -28.01,
+            "pct": -4.01,
+            "as_of": "2026-12-23"
           },
           {
             "ticker": "2432.HK",
             "name": "Dobot（越疆）",
-            "price": 17.83,
-            "prev_close": 19.04,
-            "change": -1.21,
-            "pct": -6.36,
-            "as_of": "2026-12-22"
+            "price": 17.37,
+            "prev_close": 17.83,
+            "change": -0.46,
+            "pct": -2.58,
+            "as_of": "2026-12-23"
           }
         ]
       },
@@ -504,60 +504,60 @@
           "universe": "中国A株（上海・深セン）・時価総額100億元以上・株価1元以上（値幅制限あり：±10%、科創板・創業板は±20%）",
           "gainers": [
             {
-              "ticker": "300573.SZ",
-              "name": "Shenyang Xingqi Pharmaceutical Co.,Ltd.",
-              "price": 36.29,
-              "pct": 13.23,
-              "market_cap_b": 12.9,
+              "ticker": "301550.SZ",
+              "name": "Zhejiang Sling Automobile Bearing Co., Ltd.",
+              "price": 138.92,
+              "pct": 20.0,
+              "market_cap_b": 46.6,
               "currency": "CNY",
               "exchange": "Shenzhen"
             },
             {
-              "ticker": "002969.SZ",
-              "name": "Jiamei Food Packaging (Chuzhou) Co.,Ltd",
-              "price": 9.54,
-              "pct": 10.03,
-              "market_cap_b": 10.5,
+              "ticker": "300953.SZ",
+              "name": "Ningbo Zhenyu Technology Co., Ltd.",
+              "price": 120.25,
+              "pct": 17.88,
+              "market_cap_b": 29.5,
               "currency": "CNY",
               "exchange": "Shenzhen"
             },
             {
-              "ticker": "000795.SZ",
-              "name": "Innuovo Technology Co., Ltd.",
-              "price": 10.09,
-              "pct": 10.03,
-              "market_cap_b": 11.3,
+              "ticker": "688343.SS",
+              "name": "Shenzhen Intellifusion Technologies Co., Ltd.",
+              "price": 56.49,
+              "pct": 17.79,
+              "market_cap_b": 20.6,
               "currency": "CNY",
-              "exchange": "Shenzhen"
+              "exchange": "Shanghai"
             }
           ],
           "losers": [
             {
-              "ticker": "300843.SZ",
-              "name": "Shenglan Technology Co., Ltd.",
-              "price": 101.37,
-              "pct": -10.16,
-              "market_cap_b": 17.4,
+              "ticker": "002242.SZ",
+              "name": "Joyoung Co.,Ltd",
+              "price": 33.33,
+              "pct": -9.99,
+              "market_cap_b": 25.4,
               "currency": "CNY",
               "exchange": "Shenzhen"
             },
             {
-              "ticker": "003013.SZ",
-              "name": "Guangzhou Metro Design & Research Institute Co., Ltd.",
-              "price": 24.44,
-              "pct": -10.01,
-              "market_cap_b": 11.2,
-              "currency": "CNY",
-              "exchange": "Shenzhen"
-            },
-            {
-              "ticker": "601777.SS",
-              "name": "Chongqing Afari Technology Co., Ltd.",
-              "price": 6.2,
-              "pct": -10.01,
-              "market_cap_b": 28.0,
+              "ticker": "603606.SS",
+              "name": "Ningbo Orient Wires & Cables Co.,Ltd.",
+              "price": 30.92,
+              "pct": -9.99,
+              "market_cap_b": 25.5,
               "currency": "CNY",
               "exchange": "Shanghai"
+            },
+            {
+              "ticker": "000620.SZ",
+              "name": "Winnovation Culturaltainment Development Limited",
+              "price": 1.85,
+              "pct": -9.76,
+              "market_cap_b": 10.9,
+              "currency": "CNY",
+              "exchange": "Shenzhen"
             }
           ]
         },
@@ -565,58 +565,58 @@
           "universe": "香港株・時価総額100億香港ドル以上・株価1香港ドル以上",
           "gainers": [
             {
-              "ticker": "2723.HK",
-              "name": "Beijing DeepZero Technology Co., Ltd.",
-              "price": 67.45,
-              "pct": 16.29,
-              "market_cap_b": 61.2,
-              "currency": "HKD",
-              "exchange": "HKSE"
-            },
-            {
-              "ticker": "6800.HK",
-              "name": "RAYSON",
-              "price": 374.8,
-              "pct": 11.95,
-              "market_cap_b": 40.0,
-              "currency": "HKD",
-              "exchange": "HKSE"
-            },
-            {
               "ticker": "2065.HK",
               "name": "Amicro Technology Co., Ltd.",
-              "price": 35.0,
-              "pct": 10.48,
-              "market_cap_b": 15.1,
+              "price": 39.9,
+              "pct": 14.0,
+              "market_cap_b": 17.2,
               "currency": "HKD",
               "exchange": "HKSE"
-            }
-          ],
-          "losers": [
+            },
             {
-              "ticker": "3228.HK",
-              "name": "Shenzhen Kinwong Electronic Co., Ltd.",
-              "price": 36.82,
-              "pct": -9.13,
-              "market_cap_b": 39.6,
+              "ticker": "2590.HK",
+              "name": "Beijing Geekplus Technology Co., Ltd.",
+              "price": 6.65,
+              "pct": 10.74,
+              "market_cap_b": 14.3,
               "currency": "HKD",
               "exchange": "HKSE"
             },
             {
               "ticker": "3774.HK",
               "name": "Fameglow Holdings Limited",
-              "price": 48.5,
-              "pct": -8.58,
-              "market_cap_b": 39.7,
+              "price": 53.45,
+              "pct": 10.21,
+              "market_cap_b": 43.8,
+              "currency": "HKD",
+              "exchange": "HKSE"
+            }
+          ],
+          "losers": [
+            {
+              "ticker": "3696.HK",
+              "name": "InSilico Medicine Cayman TopCo",
+              "price": 27.4,
+              "pct": -9.03,
+              "market_cap_b": 16.1,
               "currency": "HKD",
               "exchange": "HKSE"
             },
             {
-              "ticker": "6802.HK",
-              "name": "Shenzhen Camsense Technologies Co., Ltd.",
-              "price": 104.8,
-              "pct": -8.07,
-              "market_cap_b": 10.3,
+              "ticker": "0290.HK",
+              "name": "GoFintech Quantum Innovation Limited",
+              "price": 2.62,
+              "pct": -6.25,
+              "market_cap_b": 27.0,
+              "currency": "HKD",
+              "exchange": "HKSE"
+            },
+            {
+              "ticker": "1879.HK",
+              "name": "Shanghai Xizhi Technology Co., Ltd.",
+              "price": 164.7,
+              "pct": -5.24,
+              "market_cap_b": 15.5,
               "currency": "HKD",
               "exchange": "HKSE"
             }
