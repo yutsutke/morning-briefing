@@ -1,6 +1,6 @@
 {
-  "generated_at_jst": "2026-12-27T04:50:36+09:00",
-  "generated_at_utc": "2026-12-26T19:50:36+00:00",
+  "generated_at_jst": "2026-12-27T06:10:25+09:00",
+  "generated_at_utc": "2026-12-26T21:10:25+00:00",
   "location": {
     "name": "八王子",
     "lat": 35.66,
@@ -39,8 +39,8 @@
       {
         "date": "2026-12-30",
         "wday": "水",
-        "tmax": 8.3,
-        "tmin": -3.6,
+        "tmax": 8.4,
+        "tmin": -2.9,
         "pop": 0,
         "code": 3,
         "label": "曇り"
@@ -48,7 +48,7 @@
       {
         "date": "2026-12-31",
         "wday": "木",
-        "tmax": 4.4,
+        "tmax": 4.3,
         "tmin": 0.8,
         "pop": 84,
         "code": 53,
@@ -57,20 +57,20 @@
       {
         "date": "2027-01-01",
         "wday": "金",
-        "tmax": 16.8,
-        "tmin": 0.5,
+        "tmax": 15.0,
+        "tmin": 0.3,
         "pop": 98,
-        "code": 61,
-        "label": "弱い雨"
+        "code": 81,
+        "label": "やや強いにわか雨"
       },
       {
         "date": "2027-01-02",
         "wday": "土",
-        "tmax": 8.1,
-        "tmin": -1.7,
+        "tmax": 7.7,
+        "tmin": -1.6,
         "pop": 9,
-        "code": 1,
-        "label": "晴れ"
+        "code": 45,
+        "label": "霧"
       }
     ],
     "jma_text_tokyo": [
