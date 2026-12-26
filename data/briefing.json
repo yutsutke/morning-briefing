@@ -1,6 +1,6 @@
 {
-  "generated_at_jst": "2026-12-26T06:10:20+09:00",
-  "generated_at_utc": "2026-12-25T21:10:20+00:00",
+  "generated_at_jst": "2026-12-27T04:50:36+09:00",
+  "generated_at_utc": "2026-12-26T19:50:36+00:00",
   "location": {
     "name": "八王子",
     "lat": 35.66,
@@ -10,28 +10,19 @@
     "source": "open-meteo + JMA",
     "daily": [
       {
-        "date": "2026-12-26",
-        "wday": "土",
-        "tmax": 7.4,
-        "tmin": 0.4,
-        "pop": 96,
-        "code": 3,
-        "label": "曇り"
-      },
-      {
         "date": "2026-12-27",
         "wday": "日",
         "tmax": 6.8,
         "tmin": -2.4,
-        "pop": 53,
+        "pop": 22,
         "code": 1,
         "label": "晴れ"
       },
       {
         "date": "2026-12-28",
         "wday": "月",
-        "tmax": 11.1,
-        "tmin": 0.4,
+        "tmax": 10.8,
+        "tmin": 0.2,
         "pop": 0,
         "code": 0,
         "label": "快晴"
@@ -39,17 +30,17 @@
       {
         "date": "2026-12-29",
         "wday": "火",
-        "tmax": 9.1,
-        "tmin": -2.2,
-        "pop": 4,
-        "code": 1,
-        "label": "晴れ"
+        "tmax": 9.8,
+        "tmin": 1.8,
+        "pop": 8,
+        "code": 0,
+        "label": "快晴"
       },
       {
         "date": "2026-12-30",
         "wday": "水",
-        "tmax": 9.3,
-        "tmin": -2.5,
+        "tmax": 8.3,
+        "tmin": -3.6,
         "pop": 0,
         "code": 3,
         "label": "曇り"
@@ -57,29 +48,38 @@
       {
         "date": "2026-12-31",
         "wday": "木",
-        "tmax": 2.5,
-        "tmin": 0.1,
-        "pop": 56,
-        "code": 73,
-        "label": "雪"
+        "tmax": 4.4,
+        "tmin": 0.8,
+        "pop": 84,
+        "code": 53,
+        "label": "霧雨"
       },
       {
         "date": "2027-01-01",
         "wday": "金",
-        "tmax": 15.2,
-        "tmin": 0.9,
-        "pop": 82,
-        "code": 55,
-        "label": "強い霧雨"
+        "tmax": 16.8,
+        "tmin": 0.5,
+        "pop": 98,
+        "code": 61,
+        "label": "弱い雨"
+      },
+      {
+        "date": "2027-01-02",
+        "wday": "土",
+        "tmax": 8.1,
+        "tmin": -1.7,
+        "pop": 9,
+        "code": 1,
+        "label": "晴れ"
       }
     ],
     "jma_text_tokyo": [
       {
-        "date": "2026-12-26",
-        "text": "晴れ昼過ぎからくもり所により雪"
+        "date": "2026-12-27",
+        "text": "晴れ"
       },
       {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "text": "晴れ"
       }
     ]
@@ -346,20 +346,20 @@
         {
           "ticker": "000001.SS",
           "name": "上海総合",
-          "price": 3583.72,
-          "prev_close": 3578.63,
-          "change": 5.1,
-          "pct": 0.14,
-          "as_of": "2026-12-24"
+          "price": 3557.74,
+          "prev_close": 3583.72,
+          "change": -25.99,
+          "pct": -0.73,
+          "as_of": "2026-12-25"
         },
         {
           "ticker": "399001.SZ",
           "name": "深セン成分",
-          "price": 10478.06,
-          "prev_close": 10437.29,
-          "change": 40.77,
-          "pct": 0.39,
-          "as_of": "2026-12-24"
+          "price": 10310.05,
+          "prev_close": 10478.06,
+          "change": -168.01,
+          "pct": -1.6,
+          "as_of": "2026-12-25"
         },
         {
           "ticker": "000300.SS",
@@ -452,20 +452,20 @@
           {
             "ticker": "688981.SS",
             "name": "SMIC（中芯国際・上海）",
-            "price": 113.5,
-            "prev_close": 111.6,
-            "change": 1.9,
-            "pct": 1.7,
-            "as_of": "2026-12-24"
+            "price": 115.5,
+            "prev_close": 113.5,
+            "change": 2.0,
+            "pct": 1.76,
+            "as_of": "2026-12-25"
           },
           {
             "ticker": "688256.SS",
             "name": "カンブリコン（寒武紀）",
-            "price": 888.82,
-            "prev_close": 895.0,
-            "change": -6.18,
-            "pct": -0.69,
-            "as_of": "2026-12-24"
+            "price": 854.0,
+            "prev_close": 888.82,
+            "change": -34.82,
+            "pct": -3.92,
+            "as_of": "2026-12-25"
           }
         ],
         "robotics": [
@@ -481,11 +481,11 @@
           {
             "ticker": "688836.SS",
             "name": "Unitree（宇樹科技）",
-            "price": 725.37,
-            "prev_close": 669.99,
-            "change": 55.38,
-            "pct": 8.27,
-            "as_of": "2026-12-24"
+            "price": 690.0,
+            "prev_close": 725.37,
+            "change": -35.37,
+            "pct": -4.88,
+            "as_of": "2026-12-25"
           },
           {
             "ticker": "2432.HK",
