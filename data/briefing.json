@@ -1,6 +1,6 @@
 {
-  "generated_at_jst": "2026-12-27T06:10:25+09:00",
-  "generated_at_utc": "2026-12-26T21:10:25+00:00",
+  "generated_at_jst": "2026-12-28T04:50:24+09:00",
+  "generated_at_utc": "2026-12-27T19:50:24+00:00",
   "location": {
     "name": "八王子",
     "lat": 35.66,
@@ -10,19 +10,10 @@
     "source": "open-meteo + JMA",
     "daily": [
       {
-        "date": "2026-12-27",
-        "wday": "日",
-        "tmax": 6.8,
-        "tmin": -2.4,
-        "pop": 22,
-        "code": 1,
-        "label": "晴れ"
-      },
-      {
         "date": "2026-12-28",
         "wday": "月",
-        "tmax": 10.8,
-        "tmin": 0.2,
+        "tmax": 10.7,
+        "tmin": -0.6,
         "pop": 0,
         "code": 0,
         "label": "快晴"
@@ -30,56 +21,65 @@
       {
         "date": "2026-12-29",
         "wday": "火",
-        "tmax": 9.8,
+        "tmax": 9.9,
         "tmin": 1.8,
-        "pop": 8,
+        "pop": 19,
         "code": 0,
         "label": "快晴"
       },
       {
         "date": "2026-12-30",
         "wday": "水",
-        "tmax": 8.4,
-        "tmin": -2.9,
+        "tmax": 9.1,
+        "tmin": 0.7,
         "pop": 0,
-        "code": 3,
-        "label": "曇り"
+        "code": 1,
+        "label": "晴れ"
       },
       {
         "date": "2026-12-31",
         "wday": "木",
-        "tmax": 4.3,
-        "tmin": 0.8,
-        "pop": 84,
-        "code": 53,
-        "label": "霧雨"
+        "tmax": 6.4,
+        "tmin": -0.3,
+        "pop": 92,
+        "code": 61,
+        "label": "弱い雨"
       },
       {
         "date": "2027-01-01",
         "wday": "金",
-        "tmax": 15.0,
-        "tmin": 0.3,
-        "pop": 98,
-        "code": 81,
-        "label": "やや強いにわか雨"
+        "tmax": 14.8,
+        "tmin": 1.4,
+        "pop": 100,
+        "code": 61,
+        "label": "弱い雨"
       },
       {
         "date": "2027-01-02",
         "wday": "土",
-        "tmax": 7.7,
+        "tmax": 7.1,
         "tmin": -1.6,
-        "pop": 9,
+        "pop": 0,
+        "code": 45,
+        "label": "霧"
+      },
+      {
+        "date": "2027-01-03",
+        "wday": "日",
+        "tmax": 7.5,
+        "tmin": -1.9,
+        "pop": 0,
         "code": 45,
         "label": "霧"
       }
     ],
     "jma_text_tokyo": [
       {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "text": "晴れ"
       },
       {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "text": "晴れ"
       }
     ]
@@ -225,10 +225,10 @@
       {
         "ticker": "BZG27.NYM",
         "name": "ブレント原油（先物・2027-02限）",
-        "price": 90.8,
+        "price": 90.52,
         "prev_close": 90.65,
-        "change": 0.15,
-        "pct": 0.17,
+        "change": -0.13,
+        "pct": -0.14,
         "as_of": "2026-12-24",
         "recent": [
           {
@@ -249,17 +249,17 @@
           },
           {
             "date": "2026-12-24",
-            "close": 90.8
+            "close": 90.52
           }
         ]
       },
       {
         "ticker": "CL=F",
         "name": "WTI原油（先物・期近）",
-        "price": 80.93,
+        "price": 80.63,
         "prev_close": 81.29,
-        "change": -0.36,
-        "pct": -0.44,
+        "change": -0.66,
+        "pct": -0.81,
         "as_of": "2026-12-24",
         "recent": [
           {
@@ -280,7 +280,7 @@
           },
           {
             "date": "2026-12-24",
-            "close": 80.93
+            "close": 80.63
           }
         ]
       }
