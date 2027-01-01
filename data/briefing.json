@@ -1,6 +1,6 @@
 {
-  "generated_at_jst": "2027-01-02T04:50:42+09:00",
-  "generated_at_utc": "2027-01-01T19:50:42+00:00",
+  "generated_at_jst": "2027-01-02T06:10:17+09:00",
+  "generated_at_utc": "2027-01-01T21:10:17+00:00",
   "location": {
     "name": "八王子",
     "lat": 35.66,
@@ -555,7 +555,7 @@
               "name": "Innuovo Technology Co., Ltd.",
               "price": 10.97,
               "pct": -5.02,
-              "market_cap_b": 12.4,
+              "market_cap_b": 12.2,
               "currency": "CNY",
               "exchange": "Shenzhen"
             }
