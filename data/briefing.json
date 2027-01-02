@@ -1,6 +1,6 @@
 {
-  "generated_at_jst": "2027-01-02T06:10:17+09:00",
-  "generated_at_utc": "2027-01-01T21:10:17+00:00",
+  "generated_at_jst": "2027-01-03T04:50:20+09:00",
+  "generated_at_utc": "2027-01-02T19:50:20+00:00",
   "location": {
     "name": "八王子",
     "lat": 35.66,
@@ -10,19 +10,10 @@
     "source": "open-meteo + JMA",
     "daily": [
       {
-        "date": "2027-01-02",
-        "wday": "土",
-        "tmax": 7.9,
-        "tmin": -1.8,
-        "pop": 0,
-        "code": 0,
-        "label": "快晴"
-      },
-      {
         "date": "2027-01-03",
         "wday": "日",
-        "tmax": 7.0,
-        "tmin": -1.0,
+        "tmax": 7.1,
+        "tmin": -0.7,
         "pop": 2,
         "code": 0,
         "label": "快晴"
@@ -30,7 +21,7 @@
       {
         "date": "2027-01-04",
         "wday": "月",
-        "tmax": 7.7,
+        "tmax": 7.5,
         "tmin": -1.2,
         "pop": 0,
         "code": 0,
@@ -39,47 +30,56 @@
       {
         "date": "2027-01-05",
         "wday": "火",
-        "tmax": 7.8,
-        "tmin": -1.0,
-        "pop": 10,
-        "code": 1,
-        "label": "晴れ"
+        "tmax": 11.6,
+        "tmin": 0.4,
+        "pop": 8,
+        "code": 0,
+        "label": "快晴"
       },
       {
         "date": "2027-01-06",
         "wday": "水",
-        "tmax": 6.1,
-        "tmin": -1.5,
-        "pop": 9,
-        "code": 2,
-        "label": "晴れ時々曇り"
+        "tmax": 5.8,
+        "tmin": -1.1,
+        "pop": 2,
+        "code": 1,
+        "label": "晴れ"
       },
       {
         "date": "2027-01-07",
         "wday": "木",
-        "tmax": 7.7,
-        "tmin": -2.0,
-        "pop": 14,
+        "tmax": 7.0,
+        "tmin": -1.7,
+        "pop": 8,
         "code": 2,
         "label": "晴れ時々曇り"
       },
       {
         "date": "2027-01-08",
         "wday": "金",
-        "tmax": 7.1,
-        "tmin": -3.1,
-        "pop": 12,
+        "tmax": 6.5,
+        "tmin": -3.4,
+        "pop": 2,
         "code": 1,
         "label": "晴れ"
+      },
+      {
+        "date": "2027-01-09",
+        "wday": "土",
+        "tmax": 8.8,
+        "tmin": -2.8,
+        "pop": 0,
+        "code": 0,
+        "label": "快晴"
       }
     ],
     "jma_text_tokyo": [
       {
-        "date": "2027-01-02",
+        "date": "2027-01-03",
         "text": "晴れ"
       },
       {
-        "date": "2027-01-03",
+        "date": "2027-01-04",
         "text": "晴れ"
       }
     ]
